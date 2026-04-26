@@ -1,0 +1,47 @@
+{
+  "serverless_connection": {
+    "sender": {
+      "enabled": true,
+      "dest_ip": "127.0.0.1",
+      "dest_port": 8000
+    },
+    "receiver": {
+      "enabled": false,
+      "listening_ip": "0.0.0.0",
+      "listening_port": 8000
+    },
+    "autoclose": 15
+  },
+  "bwe_feedback_duration": 100,
+  "video_source": {
+    "video_disabled": {
+      "enabled": false
+    },
+    "webcam": {
+      "enabled": false
+    },
+    "video_file": {
+      "enabled": true,
+      "height": 360,
+      "width": 640,
+      "fps": 30,
+      "file_path": "inputs/yuv/static.yuv"
+    }
+  },
+  "audio_source": {
+    "microphone": {
+      "enabled": false
+    },
+    "audio_file": {
+      "enabled": true,
+      "file_path": "inputs/audio/silent.wav"
+    }
+  },
+  "save_to_file": {
+    "enabled": false
+  },
+  "logging": {
+    "enabled": true,
+    "log_output_path": "logs/10m/sender_static_10m.log"
+  }
+}

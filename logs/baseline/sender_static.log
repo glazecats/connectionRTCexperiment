@@ -1,0 +1,1084 @@
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0x380717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:69): Maximum interval between transport feedback RTCP messages (ms): 250
+(openssl_identity.cc:43): Making key pair
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(openssl_certificate.cc:109): Returning certificate
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport 40003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport 400061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: fRwU pwd: 3KiE+XM0kVwSGfGr/S3NOFY4 on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: fRwU pwd: 3KiE+XM0kVwSGfGr/S3NOFY4 on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 7519725938878767536 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[2306320286];ssrc_groups:;cname:fhIwwbwWCCe//Djp;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 2306320286
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 2306320286, extmap-allow-mixed: false, extensions: [], c_name: fhIwwbwWCCe//Djp}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 2306320286
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[1284567255,3420386263];ssrc_groups:{semantics:FID;ssrcs:[1284567255,3420386263]};cname:fhIwwbwWCCe//Djp;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 1284567255
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 1284567255, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[4002b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[4002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[4002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:47670:local::0:fRwU:3KiE+XM0kVwSGfGr/S3NOFY4:1:0:0]
+(basic_port_allocator.cc:957): Port[4002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[4002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[4002d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[4002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[4002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:43328:local::0:fRwU:3KiE+XM0kVwSGfGr/S3NOFY4:1:0:0]
+(basic_port_allocator.cc:957): Port[4002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[4002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[4002ed60::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[4002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[4002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:53351:local::0:fRwU:3KiE+XM0kVwSGfGr/S3NOFY4:1:0:0]
+(basic_port_allocator.cc:957): Port[4002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[4002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[400303a0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[400303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[400303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:41489:local::0:fRwU:3KiE+XM0kVwSGfGr/S3NOFY4:1:0:0]
+(basic_port_allocator.cc:957): Port[400303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[400303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(webrtc_sdp.cc:3316): Ignored line: a=rtcp:9 IN IP4 0.0.0.0
+(webrtc_sdp.cc:3316): Ignored line: a=rtcp:9 IN IP4 0.0.0.0
+(conductor.cc:405):  Received session description :{
+   "sdp" : "v=0\r\no=- 9076065688058219696 2 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0 1\r\na=msid-semantic: WMS stream_id\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 103 104 9 102 0 8 106 105 13 110 112 113 126\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:KCJ9\r\na=ice-pwd:oqq8RugmI/UFS4zkPyWBYBLV\r\na=ice-options:trickle\r\na=fingerprint:sha-256 6B:84:7D:BC:60:1B:AD:6E:6E:92:B3:4F:A3:B0:95:03:F1:A8:7A:2C:2A:9B:0F:C3:0E:D4:71:C5:C6:85:41:F7\r\na=setup:active\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=extmap:5 urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id\r\na=extmap:6 urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id\r\na=sendrecv\r\na=msid:stream_id audio_label\r\na=rtcp-mux\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:103 ISAC/16000\r\na=rtpmap:104 ISAC/32000\r\na=rtpmap:9 G722/8000\r\na=rtpmap:102 ILBC/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:106 CN/32000\r\na=rtpmap:105 CN/16000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:112 telephone-event/32000\r\na=rtpmap:113 telephone-event/16000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:2774084037 cname:38VQIYP7ijMW3iKW\r\nm=video 9 UDP/TLS/RTP/SAVPF 96 97 98 99 100 101 127 123 125 122 124\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:KCJ9\r\na=ice-pwd:oqq8RugmI/UFS4zkPyWBYBLV\r\na=ice-options:trickle\r\na=fingerprint:sha-256 6B:84:7D:BC:60:1B:AD:6E:6E:92:B3:4F:A3:B0:95:03:F1:A8:7A:2C:2A:9B:0F:C3:0E:D4:71:C5:C6:85:41:F7\r\na=setup:active\r\na=mid:1\r\na=extmap:14 urn:ietf:params:rtp-hdrext:toffset\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:13 urn:3gpp:video-orientation\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:12 http://www.webrtc.org/experiments/rtp-hdrext/playout-delay\r\na=extmap:11 http://www.webrtc.org/experiments/rtp-hdrext/video-content-type\r\na=extmap:7 http://www.webrtc.org/experiments/rtp-hdrext/video-timing\r\na=extmap:8 http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07\r\na=extmap:9 http://www.webrtc.org/experiments/rtp-hdrext/color-space\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=extmap:5 urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id\r\na=extmap:6 urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id\r\na=sendrecv\r\na=msid:stream_id video_label\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:96 VP8/90000\r\na=rtcp-fb:96 goog-remb\r\na=rtcp-fb:96 transport-cc\r\na=rtcp-fb:96 ccm fir\r\na=rtcp-fb:96 nack\r\na=rtcp-fb:96 nack pli\r\na=rtpmap:97 rtx/90000\r\na=fmtp:97 apt=96\r\na=rtpmap:98 VP9/90000\r\na=rtcp-fb:98 goog-remb\r\na=rtcp-fb:98 transport-cc\r\na=rtcp-fb:98 ccm fir\r\na=rtcp-fb:98 nack\r\na=rtcp-fb:98 nack pli\r\na=fmtp:98 profile-id=0\r\na=rtpmap:99 rtx/90000\r\na=fmtp:99 apt=98\r\na=rtpmap:100 VP9/90000\r\na=rtcp-fb:100 goog-remb\r\na=rtcp-fb:100 transport-cc\r\na=rtcp-fb:100 ccm fir\r\na=rtcp-fb:100 nack\r\na=rtcp-fb:100 nack pli\r\na=fmtp:100 profile-id=2\r\na=rtpmap:101 rtx/90000\r\na=fmtp:101 apt=100\r\na=rtpmap:127 AV1X/90000\r\na=rtcp-fb:127 goog-remb\r\na=rtcp-fb:127 transport-cc\r\na=rtcp-fb:127 ccm fir\r\na=rtcp-fb:127 nack\r\na=rtcp-fb:127 nack pli\r\na=rtpmap:123 rtx/90000\r\na=fmtp:123 apt=127\r\na=rtpmap:125 red/90000\r\na=rtpmap:122 rtx/90000\r\na=fmtp:122 apt=125\r\na=rtpmap:124 ulpfec/90000\r\na=ssrc-group:FID 3994492677 3607169191\r\na=ssrc:3994492677 cname:38VQIYP7ijMW3iKW\r\na=ssrc:3607169191 cname:38VQIYP7ijMW3iKW\r\n",
+   "type" : "answer"
+}
+
+(webrtc_video_engine.cc:1579): Call stats: 653843, {send_bw_bps: 0, recv_bw_bps: 0, max_pad_bps: 0, pacer_delay_ms: 0, rtt_ms: -1}
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport 40003810
+(p2p_transport_channel.cc:471): Received remote ICE parameters: ufrag=KCJ9, renomination disabled
+(dtls_transport.cc:377): DtlsTransport[0|1|__]: DTLS setup complete.
+(channel.cc:507): Channel enabled
+(channel.cc:816): Changing voice state, recv=1 send=0
+(channel.cc:507): Channel enabled
+(port.cc:382): Received STUN BINDING request id=6d4c7a494d6a5364766d4744 from unknown address 172.17.0.x:40763
+(connection.cc:312): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->zoVxp1vn:1:1853824767:prflx:udp:172.17.0.x:40763|C--W|-|0|0|7962116751024340479|-]: Connection created
+(p2p_transport_channel.cc:1071): Adding connection from peer reflexive candidate: Cand[:2881524685:1:udp:1853824767:172.17.0.x:40763:prflx::0:KCJ9:oqq8RugmI/UFS4zkPyWBYBLV:1:0:0]
+(connection.cc:723): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->zoVxp1vn:1:1853824767:prflx:udp:172.17.0.x:40763|CR-W|-|0|0|7962116751024340479|-]: Sent STUN BINDING response, to=172.17.0.x:40763, id=6d4c7a494d6a5364766d4744
+(p2p_transport_channel.cc:1817): Channel[0|1|R_]: Transport channel state changed from 0 to 2
+(jsep_transport_controller.cc:1421): 0 Transport 1 state changed. Check if state is complete.
+(jsep_transport_controller.cc:1421): 0 Transport 1 state changed. Check if state is complete.
+(p2p_transport_channel.cc:1616): Channel[0|1|R_]: Have a pingable connection for the first time; starting to ping.
+(basic_ice_controller.cc:229): Selecting connection for triggered check: Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->zoVxp1vn:1:1853824767:prflx:udp:172.17.0.x:40763|CR-W|-|0|0|7962116751024340479|-]
+(channel.cc:965): Changing video state, send=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->zoVxp1vn:1:1853824767:prflx:udp:172.17.0.x:40763|CR-W|-|0|0|7962116751024340479|-]: Sent STUN BINDING request, id=715367665237614b6f437762, use_candidate=1, nomination=0
+(peer_connection.cc:4794): Session: 7519725938878767536 Old state: kHaveLocalOffer New state: kStable
+(channel.cc:881): Setting remote voice description
+(dtls_transport.cc:577): DtlsTransport[0|1|__]: Packet received before DTLS started.
+(dtls_transport.cc:586): DtlsTransport[0|1|__]: Caching DTLS ClientHello packet until DTLS is started.
+(webrtc_voice_engine.cc:1311): WebRtcVoiceMediaChannel::SetSendParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}], extmap-allow-mixed: false, max_bandwidth_bps: -1, mid: 0, options: AudioOptions {}}
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 2306320286, extmap-allow-mixed: false, extensions: [], c_name: fhIwwbwWCCe//Djp}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: 32000, max_bitrate_bps: 32000, send_codec_spec: {nack_enabled: false, transport_cc_enabled: true, cng_payload_type: <unset>, payload_type: 111, format: {name: opus, clockrate_hz: 48000, num_channels: 2, parameters: {minptime: 10, useinbandfec: 1}}}}
+(webrtc_voice_engine.cc:1712): Recreate all the receive streams because the send codec has changed.
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 2306320286, extmap-allow-mixed: false, extensions: [{uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}], c_name: fhIwwbwWCCe//Djp}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: 32000, max_bitrate_bps: 32000, send_codec_spec: {nack_enabled: false, transport_cc_enabled: true, cng_payload_type: <unset>, payload_type: 111, format: {name: opus, clockrate_hz: 48000, num_channels: 2, parameters: {minptime: 10, useinbandfec: 1}}}}
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 2306320286, extmap-allow-mixed: false, extensions: [{uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}], c_name: fhIwwbwWCCe//Djp}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: 32000, max_bitrate_bps: 32000, send_codec_spec: {nack_enabled: false, transport_cc_enabled: true, cng_payload_type: <unset>, payload_type: 111, format: {name: opus, clockrate_hz: 48000, num_channels: 2, parameters: {minptime: 10, useinbandfec: 1}}}}
+(webrtc_voice_engine.cc:2169): WebRtcVoiceMediaChannel::SetMaxSendBitrate.
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(connection.cc:1082): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->zoVxp1vn:1:1853824767:prflx:udp:172.17.0.x:40763|CR-I|-|0|0|7962116751024340479|-]: Received STUN BINDING response, id=715367665237614b6f437762, code=0, rtt=2, pings_since_last_response=715367665237614b6f437762 
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:1859): AddRecvStream: {id:audio_label;ssrcs:[2774084037];ssrc_groups:;cname:38VQIYP7ijMW3iKW;stream_ids:stream_id;}
+(basic_port_allocator.cc:1140): All candidates gathered for 0:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 0, component 1 gathering complete
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=true, enable_rtx_handling=false
+(p2p_transport_channel.cc:275): Switching selected connection due to: candidate pair state changed
+(p2p_transport_channel.cc:1731): Channel[0|1|R_]: New selected connection: Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->zoVxp1vn:1:1853824767:prflx:udp:172.17.0.x:40763|CRWS|S|0|0|7962116751024340479|2]
+(audio_receive_stream.cc:123): AudioReceiveStream: 2774084037
+(audio_receive_stream.cc:380): AudioReceiveStream::ConfigureStream: {rtp: {remote_ssrc: 2774084037, local_ssrc: 2306320286, transport_cc: on, nack: {rtp_history_ms: 0}, extensions: [{uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}]}, rtcp_send_transport: (Transport), sync_group: stream_id}
+(channel.cc:352): Network route was changed.
+(channel.cc:352): Network route was changed.
+(channel.cc:681): Add remote ssrc: 2774084037
+(dtls_transport.cc:828): DtlsTransport[0|1|__]: configuring DTLS handshake timeout 50 based on ICE RTT 2
+(openssl_stream_adapter.cc:793): BeginSSL with peer.
+(dtls_transport.cc:733): DtlsTransport[0|1|__]: DtlsTransport: Started DTLS handshake
+(srtp_transport.cc:366): The params in SRTP transport are reset.
+(dtls_transport.cc:739): DtlsTransport[0|1|__]: Handling cached DTLS ClientHello packet.
+(jsep_transport_controller.cc:1421): 0 Transport 1 state changed. Check if state is complete.
+(channel.cc:816): Changing voice state, recv=1 send=0
+(rtp_transport_controller_send.cc:295): Network route changed on transport 0: new_route = [ connected: 1 local: [ 1/1 Ethernet turn: 0 ] remote: [ 1/1 Ethernet turn: 0 ] packet_overhead_bytes: 28 ]
+(channel.cc:1064): Setting remote video description
+(openssl_stream_adapter.cc:1074): Accepted peer certificate.
+(webrtc_video_engine.cc:808): SetSendParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], conference_mode: no, extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}], extmap-allow-mixed: false, max_bandwidth_bps: -1, mid: 1}
+(webrtc_video_engine.cc:751): WebRTC-FlexFEC-03 field trial is not enabled.
+(webrtc_video_engine.cc:816): Negotiated codec: VideoCodec[96:VP8]
+(webrtc_video_engine.cc:816): Negotiated codec: VideoCodec[98:VP9]
+(webrtc_video_engine.cc:816): Negotiated codec: VideoCodec[100:VP9]
+(webrtc_video_engine.cc:816): Negotiated codec: VideoCodec[127:AV1X]
+(dtls_transport.cc:661): DtlsTransport[0|1|__]: DTLS handshake complete.
+(webrtc_video_engine.cc:2142): RecreateWebRtcStream (send) because of SetCodec.
+(jsep_transport_controller.cc:1344):  Transport 0 writability changed to 1.
+(alr_experiment.cc:79): Using ALR experiment settings: pacing factor: 1, max pacer queue length: 2875, ALR bandwidth usage percent: 80, ALR start budget level percent: 40, ALR end budget level percent: -60, ALR experiment group ID: 3
+(video_stream_encoder.cc:1928): Automatic animation detection experiment is disabled.
+(dtls_srtp_transport.cc:220): Extracting keys from transport: 0
+(balanced_degradation_settings.cc:96): Unsupported size, value ignored.
+(balanced_degradation_settings.cc:96): Unsupported size, value ignored.
+(video_send_stream_impl.cc:231): VideoSendStreamInternal: {encoder_settings: { experiment_cpu_load_estimator: off}}, rtp: {ssrcs: [1284567255], rids: [], mid: '1', rtcp_mode: RtcpMode::kReducedSize, max_packet_size: 1200, extmap-allow-mixed: false, extensions: [{uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}], lntf: {enabled: false}, nack: {rtp_history_ms: 1000}, ulpfec: {ulpfec_payload_type: 124, red_payload_type: 125, red_rtx_payload_type: 122}, payload_name: VP8, payload_type: 96, raw_payload: false, flexfec: {payload_type: -1, ssrc: 0, protected_media_ssrcs: []}, rtx: {ssrcs: [3420386263], payload_type: 97}, c_name: fhIwwbwWCCe//Djp}, rtcp_report_interval_ms: 1000, send_transport: (Transport), render_delay_ms: 0, target_delay_ms: 0, suspend_below_min_bitrate: off}
+(srtp_transport.cc:311): SRTP activated with negotiated parameters: send cipher_suite 1 recv cipher_suite 1
+(channel.cc:537): Channel writable (0) for the first time
+(channel.cc:537): Channel writable (1) for the first time
+(video_stream_encoder.cc:419): ConfigureEncoder requested.
+(video_send_stream.cc:177): VideoSendStream::Stop
+(webrtc_video_engine.cc:977): SetFeedbackOptions on all the receive streams because the send codec or RTCP mode has changed.
+(webrtc_video_engine.cc:1383): AddRecvStream: {id:video_label;ssrcs:[3994492677,3607169191];ssrc_groups:{semantics:FID;ssrcs:[3994492677,3607169191]};cname:38VQIYP7ijMW3iKW;stream_ids:stream_id;}
+(video_send_stream_impl.cc:386): VideoSendStream::Stop
+(video_receive_stream2.cc:228): VideoReceiveStream2: {decoders: [{payload_type: 96, payload_name: VP8, codec_params: {}}, {payload_type: 98, payload_name: VP9, codec_params: {profile-id: 0}}, {payload_type: 100, payload_name: VP9, codec_params: {profile-id: 2}}, {payload_type: 127, payload_name: AV1X, codec_params: {}}], rtp: {remote_ssrc: 3994492677, local_ssrc: 1284567255, rtcp_mode: RtcpMode::kReducedSize, rtcp_xr: {receiver_reference_time_report: off}, transport_cc: on, lntf: {enabled: false}, nack: {rtp_history_ms: 1000}, ulpfec_payload_type: 124, red_type: 125, rtx_ssrc: 3607169191, rtx_payload_types: {97 (pt) -> 96 (apt), 99 (pt) -> 98 (apt), 101 (pt) -> 100 (apt), 122 (pt) -> 125 (apt), 123 (pt) -> 127 (apt), }, raw_payload_types: {}, extensions: [{uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}]}, renderer: (renderer), render_delay_ms: 10, sync_group: stream_id, target_delay_ms: 0}
+(channel.cc:681): Add remote ssrc: 3994492677
+(video_send_stream.cc:148): UpdateActiveSimulcastLayers: {1}
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 0 bps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 10000 kbps
+(channel.cc:965): Changing video state, send=1
+(call.cc:1056): UpdateAggregateNetworkState: aggregate_state change to up
+(peer_connection.cc:4698): Changing IceConnectionState 0 => 1
+(peer_connection.cc:5950): Non-rejected SCTP m= section is needed to get the SSL Role of the SCTP transport.
+(peer_connection.cc:3254): Processing the MSIDs for MID=0 (streams=[stream_id]).
+(peer_connection.cc:3265): Processing the addition of a remote track for MID=0.
+(rtp_transceiver.cc:259): Changing transceiver (MID=0) current direction from <not set> to kSendRecv.
+(rtp_transport_controller_send.cc:599): Creating fallback congestion controller
+(alpha_cc_network_control.cc:61): Using AlphaRTC
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 32 kbps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 10032 kbps
+(bitrate_allocator.cc:394): AlphaRTC: Current BWE 300000
+(channel.cc:816): Changing voice state, recv=1 send=1
+(video_stream_encoder.cc:1698): Video suspend state changed to: not suspended
+(video_send_stream.cc:148): UpdateActiveSimulcastLayers: {1}
+(channel.cc:965): Changing video state, send=1
+(webrtc_voice_engine.cc:1959): SetOutputVolume() to 1 for recv stream with ssrc 2774084037
+(peer_connection.cc:3254): Processing the MSIDs for MID=1 (streams=[stream_id]).
+(peer_connection.cc:3265): Processing the addition of a remote track for MID=1.
+(rtp_transceiver.cc:259): Changing transceiver (MID=1) current direction from <not set> to kSendRecv.
+(webrtc_video_engine.cc:3331): Absent receive stream; ignoring clearing encoded frame sink for ssrc 0
+(webrtc_video_engine.cc:1528): SetSink: ssrc:3994492677 (ptr)
+(conductor.cc:321): OnAddTrack a9e3cf8d-aa4f-4fc6-8313-09fb127ecf64
+(conductor.cc:321): OnAddTrack ba7ded2e-db1f-4bdf-b260-9b8ac0f3aa41
+(peer_connection.cc:4717): Changing standardized IceConnectionState 0 => 1
+(peer_connection.cc:4717): Changing standardized IceConnectionState 1 => 2
+(peer_connection.cc:6328): Changing to ICE completed state because all transports are complete.
+(peer_connection.cc:4698): Changing IceConnectionState 1 => 2
+(peer_connection.cc:4698): Changing IceConnectionState 2 => 3
+(peer_connection.cc:4717): Changing standardized IceConnectionState 2 => 3
+(conductor.cc:68): OnSuccess
+(conductor.cc:437):  Received candidate :{
+   "candidate" : "candidate:4112619227 1 udp 2122260223 172.17.0.2 40763 typ host generation 0 ufrag KCJ9 network-id 1",
+   "sdpMLineIndex" : 0,
+   "sdpMid" : "0"
+}
+
+(rtp_sender_audio.cc:309): First audio RTP packet sent to pacer
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=640x360, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 640x360 fps: 60 min_kbps: 30 target_kbps: 1700 max_kbps: 1700 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(quality_scaler.cc:284): QP thresholds: low: 29, high: 95
+(video_stream_encoder.cc:1123): Dropping frame. Too large for target bitrate.
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 62 kbps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 1732 kbps
+(video_stream_adapter.cc:262): Scaling down resolution, max pixels: 138240
+(video_stream_adapter.cc:262): Scaling down resolution, max pixels: 138240
+(video_stream_encoder_resource_manager.cc:679): Downgrade counts: fps: {cpu:0quality:0}, resolution {cpu:0quality:1}
+(video_adapter.cc:277): Frame size changed: scaled 1 / out 2 / in 2 Changes: 1 Input: 640x360 Scale: 3/4 Output: 480x270 fps: 60/-1 alignment: 1
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=480x270, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 480x270 fps: 60 min_kbps: 30 target_kbps: 1700 max_kbps: 1700 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(video_stream_encoder.cc:1123): Dropping frame. Too large for target bitrate.
+(video_stream_adapter.cc:262): Scaling down resolution, max pixels: 77760
+(video_stream_adapter.cc:262): Scaling down resolution, max pixels: 77760
+(video_stream_encoder_resource_manager.cc:679): Downgrade counts: fps: {cpu:0quality:0}, resolution {cpu:0quality:2}
+(video_adapter.cc:277): Frame size changed: scaled 2 / out 3 / in 3 Changes: 2 Input: 640x360 Scale: 1/2 Output: 320x180 fps: 60/-1 alignment: 1
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=320x180, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 320x180 fps: 60 min_kbps: 30 target_kbps: 600 max_kbps: 600 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 62 kbps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 632 kbps
+(video_stream_encoder.cc:1210): Encoder settings changed from EncoderInfo { ScalingSettings { min_pixels_per_frame = 57600 }, requested_resolution_alignment = 1, supports_native_handle = 0, implementation_name = 'unknown', has_trusted_rate_controller = 0, is_hardware_accelerated = 1, has_internal_source = 0, fps_allocation = [[ 1] ], resolution_bitrate_limits = [] , supports_simulcast = 0} to EncoderInfo { ScalingSettings { Thresholds { low = 29, high = 95}, min_pixels_per_frame = 57600 }, requested_resolution_alignment = 1, supports_native_handle = 0, implementation_name = 'libvpx', has_trusted_rate_controller = 0, is_hardware_accelerated = 0, has_internal_source = 0, fps_allocation = [[ 1] ], resolution_bitrate_limits = [] , supports_simulcast = 1}
+(rtp_sender_video.cc:616): Sent first RTP packet of the first video frame (pre-pacer)
+(rtp_sender_video.cc:620): Sent last RTP packet of the first video frame (pre-pacer)
+(video_send_stream_impl.cc:465): SignalEncoderActive, Encoder is active.
+(quality_scaler.cc:378): Checking average QP 8 (8).
+(video_stream_adapter.cc:275): Scaling up resolution, max pixels: 230400
+(video_stream_adapter.cc:275): Scaling up resolution, max pixels: 230400
+(video_stream_encoder_resource_manager.cc:679): Downgrade counts: fps: {cpu:0quality:0}, resolution {cpu:0quality:1}
+(video_adapter.cc:277): Frame size changed: scaled 121 / out 122 / in 122 Changes: 3 Input: 640x360 Scale: 3/4 Output: 480x270 fps: 60/-1 alignment: 1
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=480x270, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 480x270 fps: 60 min_kbps: 30 target_kbps: 1700 max_kbps: 1700 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 62 kbps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 1732 kbps
+(bitrate_allocator.cc:394): AlphaRTC: Current BWE 300000
+(quality_scaler.cc:378): Checking average QP 14 (14).
+(video_stream_adapter.cc:400): Removing resolution down-scaling setting.
+(video_stream_adapter.cc:275): Scaling up resolution, max pixels: 2147483647
+(video_stream_adapter.cc:275): Scaling up resolution, max pixels: 2147483647
+(video_stream_encoder_resource_manager.cc:679): Downgrade counts: fps: {cpu:0quality:0}, resolution {cpu:0quality:0}
+(video_adapter.cc:277): Frame size changed: scaled 180 / out 182 / in 182 Changes: 4 Input: 640x360 Scale: 1/1 Output: 640x360 fps: 60/-1 alignment: 1
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=640x360, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 640x360 fps: 60 min_kbps: 30 target_kbps: 1700 max_kbps: 1700 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(quality_scaler.cc:378): Checking average QP 21 (21).
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 1415449360 in NTP clock: 3986100525561 estimated time in receiver NTP clock: 3986100525562
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 1415929840 in NTP clock: 3986100535570 estimated time in receiver NTP clock: 3986100535576
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 1416410320 in NTP clock: 3986100545580 estimated time in receiver NTP clock: 3986100545586
+(conductor.cc:365): Received unknown message. BYE
+(openssl_stream_adapter.cc:912): Cleanup
+(dtls_transport.cc:682): DtlsTransport[0|1|_W]: DTLS transport closed by remote
+(jsep_transport_controller.cc:1344):  Transport 0 writability changed to 0.
+(peer_connection.cc:4698): Changing IceConnectionState 3 => 5
+(peer_connection.cc:4717): Changing standardized IceConnectionState 3 => 2
+(channel.cc:550): Channel not writable (0)
+(channel.cc:550): Channel not writable (1)
+(srtp_transport.cc:366): The params in SRTP transport are reset.
+(channel.cc:816): Changing voice state, recv=1 send=1
+(video_send_stream.cc:148): UpdateActiveSimulcastLayers: {1}
+(channel.cc:965): Changing video state, send=1
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(rtp_rtcp_impl.cc:133): Process: Timeout: No RTCP RR received.
+(rtp_rtcp_impl.cc:135): Process: Timeout: No increase in RTCP RR extended highest sequence number.
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(connection.cc:814): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-WI|S|0|0|9115038255631187454|0]: Unwritable after 5 ping failures and 5034 ms without a response, ms since last received ping=7541 ms since last received data=7238 rtt=100
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=597755694675543843435869, use_candidate=1, nomination=0
+(dtls_transport.cc:539): DtlsTransport[0|1|__]: OnWritableState() called in state DTLS_TRANSPORT_CLOSED.
+(jsep_transport_controller.cc:1421): 0 Transport 1 state changed. Check if state is complete.
+(peer_connection.cc:4717): Changing standardized IceConnectionState 2 => 5
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=61644c4d574564474d5a6f6d, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=79595466544a6e4f784b2b69, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=70612f694c4f593256733975, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=546f2b616751447a77313033, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=48614e324c35783249514570, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=723470636356426e38325347, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=686175706646497274744957, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=424d755368743367687a6f35, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7572312f4232497a42676531, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7636426b476d7775392b7672, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=384179317a7a735355697742, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5744356e614a6f4861763331, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=416d366561506d644d505a53, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2f724334367a666b5669694d, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=43306e744452744f74574f72, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6a373341454f78704e4d5667, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=353446794d6d61624b544848, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6272365a454a576e53566849, use_candidate=1, nomination=0
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4353794550564a46692f586b, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=786e77565a4a305054566b58, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=727656776e5641773964306d, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4b596e57342f5039554f5571, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=3330375945434f716b41574c, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=773666774b63466a466e3648, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6a4461623338666233556756, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4439747a4d626d764c6b6269, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=644a3867365358782f6a6f43, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=74717537486b557959743167, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=445835674a6d5731647a4a4b, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6a6c516e6534477675443743, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=46776d504148766f682f7243, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=31706f4c48646f4c63435872, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=476d7866376a386368344d4d, use_candidate=1, nomination=0
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 1416890800 in NTP clock: 3986100555590 estimated time in receiver NTP clock: 3986100555596
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=35775866715a53332f35754f, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=464249747a3751686a69482b, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6e2f7368444e505933723538, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=734d52584b6c3761322b6450, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=317167546159686c59463062, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6a3535416e5867455267384a, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=52744f534d316c6c46483471, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2f572f455a6d34537875586d, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4b64414c4a36686e6e71355a, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=63677835665239495a505333, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5755315663674c6e656b625a, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6f43306e696266534f726d71, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=445a543444577a345674352f, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5233314a7734547a6c446839, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5474375636554c756e486456, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=596768445146684c762f4b6f, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=675a6d6b74376a4a77683264, use_candidate=1, nomination=0
+(stun_port.cc:96): Binding request timed out from 172.17.0.x:47670 (eth0)
+(basic_port_allocator.cc:1065): Port[4002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5a795866687a2b7766387958, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4b784c756d7a485a7a553771, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b7a477246576e486879504d, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=516d3764703941554e794756, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=587075576b6d34495a594762, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b526f3433666f544432684b, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=722f4331547031673143716a, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4b54696750596777554c354d, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=3432754a6d4b6a5666334747, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=564947435a2b7243774e452b, use_candidate=1, nomination=0
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6f70764468544f4a6e767968, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=484741515058344363456141, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=664f4e2f446a786c48335964, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=524d776f39533238396f5838, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=3174476571577364614c426e, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b4a65344a6e6e4f754f4b4f, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=76594c4a6e436a6b4c396452, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5948617831716131556d7569, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=326c63475a31384a2b416363, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=566155392b37726a4c734f32, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4c4338764b70555754335231, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=506f68515768436a67456a2b, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=784f396871516949336f444c, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5548497a674745663145786e, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=67536f456143514d57357a72, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4e4b49484b75734d6f776456, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=414733737045387272327434, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=517559723946436c536e7343, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=75464a345764664571316362, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=41585349615a46334a786441, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2f7958755452753938516a78, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6d746172567552346a33534d, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6475426f6977434a64623647, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=3933664c64792b332b6c5a73, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=76646639416e7a5a694c5867, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4b47306f56366d5851414870, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=456b7a48776a556e3868486d, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=53487152494b474562514242, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6f74477a4e486a5930475575, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=32316e44794462334a516f52, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4b4b35526237744443336b57, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=36563331302f696a4748324a, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b766b64315469466b73576f, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5766633554756e774a526e6f, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7133466658682f4a6a4b6d63, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7547666d3645716b50535639, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2f416c4f4436754532673266, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b53733379616649704a4b58, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4e73324a2f494e4d4b4e5247, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6f51574e3754793767566679, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b3445752b582b664277456b, use_candidate=1, nomination=0
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=784a526c425364355a6d6c43, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=736c692b4953544e66523678, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=764d7a5244634864566c566f, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=3777303865325638764d436b, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=52676b2f444a536458647449, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=3861486b766b723364625868, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=747a396f7065335561415a44, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=572f5379314e693551545548, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6f44417962326666646b6938, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=57465062764b774f64425858, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=69375268535a355257796741, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=586c6f76592f6c4d38722b77, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6763526e6672627036365659, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=53657070515a56373763796f, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=50696d4c6877743637313147, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=687653383566566246584267, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=75726e74486743536232306d, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6b6d45487a45367765445068, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=574754714c636365744f6772, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7a4568356766693145586474, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=71445372394272316b72474b, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7330355669614975756e4661, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=68453171457a4a4239345033, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=792f354d5478544d68614674, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=422b4e57424d77456130656c, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=55627962632f526272335476, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5875746d5a39545355385164, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=365850456b68796e777a7132, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=3933795064682b5356765878, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=624d3959546b2f765678654e, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6f55624d6b6a6f7135352f48, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=576f556a7968484c37533449, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4663465163656d48564f796c, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=434c34554f79614b73725033, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7a65532b43416357697a7844, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=616c6f585258526948397244, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5a3956344a386a6676583756, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=317447753341567855785654, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=453171464d4432372b4f3771, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=76786955314b6d7276394371, use_candidate=1, nomination=0
+(rtp_rtcp_impl.cc:133): Process: Timeout: No RTCP RR received.
+(rtp_rtcp_impl.cc:135): Process: Timeout: No increase in RTCP RR extended highest sequence number.
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=58756f4d426a782b38333136, use_candidate=1, nomination=0
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=695469537744587866445274, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4c34626b2f7036594f496354, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4a4541657967654967314f75, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=76797862376d42665446396c, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b2b5853397261546d745766, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7231484841494e54436a6674, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b564d31743941784532766b, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7632485375697a596a456443, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6137304e415a705539335268, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4349514638394f4c70716279, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=474d572f3850694230495233, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=574646383036465055573661, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=3079365844566b7a6f724b78, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=69706d6d7455453044784b75, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=756f5173356153524575366c, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4e2b756e56454f5053594f64, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=676366714130383844525830, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=516164494938675658442f32, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7770436b4a75383252614858, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b744c685337363344585257, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=654779723638756e35665769, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=767643427677483042653331, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=54487646723474576973574f, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=515535534549314b44597157, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=42433631475167474f464955, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=385a34374b4a583558646f6c, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=436f562f652b576a7957335a, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=3473324b614646654c796358, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=35374e633874386c34375257, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=70704877662f473131394543, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=5538743534394d542b47414e, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6171496d574f4e5837307273, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2f642b704464526e636b6c54, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=586477782f44313036435937, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=2b453341743833426d466d59, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7836436f626472686d33376b, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=33342f75477075433664476a, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4f496d6573506e736762535a, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=434c597447674e7079457679, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=726e526e3756545635673334, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=473776462b71567a77464754, use_candidate=1, nomination=0
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=6944542b693363716c654658, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=44347234735838575567356a, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=32355248465a394e32334c75, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=784337425339554754354e34, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4a346c5a77617475446a6c54, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7a6f2b4c4354614d30624d62, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=70345559625a5a457a524e65, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=795552424e6a733475734951, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=71314c424e6e756c34752b48, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=33756c5330783972724c4236, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7733384c626c4c456f454a44, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4d366a6b7a32392f4f714b66, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4443474d6646692f33515138, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=49456d744d766c6a512b346c, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4f3170472f6a4b4766316b69, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=36754a754973524872506e64, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=455245774641687a63776963, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4876456e7a4c6f7074525944, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=7468327a44695134566d546e, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=506c3268527442766f476664, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=44465335526956626a696e47, use_candidate=1, nomination=0
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=624659575038547374465977, use_candidate=1, nomination=0
+(connection.cc:828): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-wI|S|0|0|9115038255631187454|0]: Timed out after 15036 ms without a response, rtt=100
+(connection.cc:1167): Conn[40006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:JHng2iWl:1:0:local:udp:172.17.0.x:47670->b3wf5xbv:1:2122260223:local:udp:172.17.0.x:40763|C-xI|S|0|0|9115038255631187454|0]: Sent STUN BINDING request, id=4b4856754a33494a64716162, use_candidate=1, nomination=0
+(p2p_transport_channel.cc:1817): Channel[0|1|__]: Transport channel state changed from 2 to 3
+(jsep_transport_controller.cc:1421): 0 Transport 1 state changed. Check if state is complete.
+(jsep_transport_controller.cc:1421): 0 Transport 1 state changed. Check if state is complete.
+(peer_connection.cc:4698): Changing IceConnectionState 5 => 4
+(peer_connection.cc:4717): Changing standardized IceConnectionState 5 => 4
+(connection.cc:1216): Connection deleted with number of pings sent: 318
+(p2p_transport_channel.cc:2007): Channel[0|1|__]: Removed connection 40006b40 (0 remaining)
+(p2p_transport_channel.cc:2017): Selected connection destroyed. Will choose a new one.
+(p2p_transport_channel.cc:1760): Channel[0|1|__]: No selected connection
+(channel.cc:352): Network route was changed.
+(channel.cc:352): Network route was changed.
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 1417371280 in NTP clock: 3986100565600 estimated time in receiver NTP clock: 3986100565607
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 1417851280 in NTP clock: 3986100575599 estimated time in receiver NTP clock: 3986100575607
+(video_stream_encoder.cc:910): Number of frames: captured 1799, dropped (due to congestion window pushback) 0, dropped (due to encoder blocked) 0, interval_ms 60000
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 1418331760 in NTP clock: 3986100585609 estimated time in receiver NTP clock: 3986100585617
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 1418812240 in NTP clock: 3986100595619 estimated time in receiver NTP clock: 3986100595626
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 1419292720 in NTP clock: 3986100605629 estimated time in receiver NTP clock: 3986100605637
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0x600717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:69): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(openssl_certificate.cc:109): Returning certificate
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport 68003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport 680061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: 1/Dd pwd: uTyiL/vsbJXx+m5bc4GC5wkt on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: 1/Dd pwd: uTyiL/vsbJXx+m5bc4GC5wkt on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 7784887155308733780 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[828680626];ssrc_groups:;cname:v7eRZE5Zyj0Rssl1;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 828680626
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 828680626, extmap-allow-mixed: false, extensions: [], c_name: v7eRZE5Zyj0Rssl1}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 828680626
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[3140612431,2268486335];ssrc_groups:{semantics:FID;ssrcs:[3140612431,2268486335]};cname:v7eRZE5Zyj0Rssl1;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 3140612431
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 3140612431, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[6802b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[6802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[6802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:53662:local::0:1/Dd:uTyiL/vsbJXx+m5bc4GC5wkt:1:0:0]
+(basic_port_allocator.cc:957): Port[6802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[6802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[6802d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[6802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[6802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:47844:local::0:1/Dd:uTyiL/vsbJXx+m5bc4GC5wkt:1:0:0]
+(basic_port_allocator.cc:957): Port[6802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[6802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(webrtc_sdp.cc:3316): Ignored line: a=rtcp:9 IN IP4 0.0.0.0
+(webrtc_sdp.cc:3316): Ignored line: a=rtcp:9 IN IP4 0.0.0.0
+(conductor.cc:405):  Received session description :{
+   "sdp" : "v=0\r\no=- 6071571833971141279 2 IN IP4 127.0.0.1\r\ns=-\r\nt=0 0\r\na=group:BUNDLE 0 1\r\na=msid-semantic: WMS stream_id\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 103 104 9 102 0 8 106 105 13 110 112 113 126\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:9Yek\r\na=ice-pwd:KGAQ7aACX27wcKSVbJ8mYq0M\r\na=ice-options:trickle\r\na=fingerprint:sha-256 45:55:D9:D9:EC:C7:FD:91:A2:B5:94:88:E9:F3:5A:42:DC:31:76:EB:96:5F:EE:9F:94:2F:7E:E9:21:20:95:FF\r\na=setup:active\r\na=mid:0\r\na=extmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=extmap:5 urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id\r\na=extmap:6 urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id\r\na=sendrecv\r\na=msid:stream_id audio_label\r\na=rtcp-mux\r\na=rtpmap:111 opus/48000/2\r\na=rtcp-fb:111 transport-cc\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:103 ISAC/16000\r\na=rtpmap:104 ISAC/32000\r\na=rtpmap:9 G722/8000\r\na=rtpmap:102 ILBC/8000\r\na=rtpmap:0 PCMU/8000\r\na=rtpmap:8 PCMA/8000\r\na=rtpmap:106 CN/32000\r\na=rtpmap:105 CN/16000\r\na=rtpmap:13 CN/8000\r\na=rtpmap:110 telephone-event/48000\r\na=rtpmap:112 telephone-event/32000\r\na=rtpmap:113 telephone-event/16000\r\na=rtpmap:126 telephone-event/8000\r\na=ssrc:830866052 cname:x2qwrsyFOuldt4Rg\r\nm=video 9 UDP/TLS/RTP/SAVPF 96 97 98 99 100 101 127 123 125 122 124\r\nc=IN IP4 0.0.0.0\r\na=rtcp:9 IN IP4 0.0.0.0\r\na=ice-ufrag:9Yek\r\na=ice-pwd:KGAQ7aACX27wcKSVbJ8mYq0M\r\na=ice-options:trickle\r\na=fingerprint:sha-256 45:55:D9:D9:EC:C7:FD:91:A2:B5:94:88:E9:F3:5A:42:DC:31:76:EB:96:5F:EE:9F:94:2F:7E:E9:21:20:95:FF\r\na=setup:active\r\na=mid:1\r\na=extmap:14 urn:ietf:params:rtp-hdrext:toffset\r\na=extmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na=extmap:13 urn:3gpp:video-orientation\r\na=extmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na=extmap:12 http://www.webrtc.org/experiments/rtp-hdrext/playout-delay\r\na=extmap:11 http://www.webrtc.org/experiments/rtp-hdrext/video-content-type\r\na=extmap:7 http://www.webrtc.org/experiments/rtp-hdrext/video-timing\r\na=extmap:8 http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07\r\na=extmap:9 http://www.webrtc.org/experiments/rtp-hdrext/color-space\r\na=extmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na=extmap:5 urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id\r\na=extmap:6 urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id\r\na=sendrecv\r\na=msid:stream_id video_label\r\na=rtcp-mux\r\na=rtcp-rsize\r\na=rtpmap:96 VP8/90000\r\na=rtcp-fb:96 goog-remb\r\na=rtcp-fb:96 transport-cc\r\na=rtcp-fb:96 ccm fir\r\na=rtcp-fb:96 nack\r\na=rtcp-fb:96 nack pli\r\na=rtpmap:97 rtx/90000\r\na=fmtp:97 apt=96\r\na=rtpmap:98 VP9/90000\r\na=rtcp-fb:98 goog-remb\r\na=rtcp-fb:98 transport-cc\r\na=rtcp-fb:98 ccm fir\r\na=rtcp-fb:98 nack\r\na=rtcp-fb:98 nack pli\r\na=fmtp:98 profile-id=0\r\na=rtpmap:99 rtx/90000\r\na=fmtp:99 apt=98\r\na=rtpmap:100 VP9/90000\r\na=rtcp-fb:100 goog-remb\r\na=rtcp-fb:100 transport-cc\r\na=rtcp-fb:100 ccm fir\r\na=rtcp-fb:100 nack\r\na=rtcp-fb:100 nack pli\r\na=fmtp:100 profile-id=2\r\na=rtpmap:101 rtx/90000\r\na=fmtp:101 apt=100\r\na=rtpmap:127 AV1X/90000\r\na=rtcp-fb:127 goog-remb\r\na=rtcp-fb:127 transport-cc\r\na=rtcp-fb:127 ccm fir\r\na=rtcp-fb:127 nack\r\na=rtcp-fb:127 nack pli\r\na=rtpmap:123 rtx/90000\r\na=fmtp:123 apt=127\r\na=rtpmap:125 red/90000\r\na=rtpmap:122 rtx/90000\r\na=fmtp:122 apt=125\r\na=rtpmap:124 ulpfec/90000\r\na=ssrc-group:FID 427871326 1010079456\r\na=ssrc:427871326 cname:x2qwrsyFOuldt4Rg\r\na=ssrc:1010079456 cname:x2qwrsyFOuldt4Rg\r\n",
+   "type" : "answer"
+}
+
+(webrtc_video_engine.cc:1579): Call stats: 823150, {send_bw_bps: 0, recv_bw_bps: 0, max_pad_bps: 0, pacer_delay_ms: 0, rtt_ms: -1}
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport 68003810
+(p2p_transport_channel.cc:471): Received remote ICE parameters: ufrag=9Yek, renomination disabled
+(dtls_transport.cc:377): DtlsTransport[0|1|__]: DTLS setup complete.
+(channel.cc:507): Channel enabled
+(channel.cc:816): Changing voice state, recv=1 send=0
+(channel.cc:507): Channel enabled
+(port.cc:382): Received STUN BINDING request id=2b7a31444e4f4a796c415550 from unknown address 172.17.0.x:53680
+(connection.cc:312): Conn[68006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:Zw2iFTM2:1:0:local:udp:172.17.0.x:53662->E65CKzQn:1:1853824767:prflx:udp:172.17.0.x:53680|C--W|-|0|0|7962116751024340479|-]: Connection created
+(p2p_transport_channel.cc:1071): Adding connection from peer reflexive candidate: Cand[:2563843583:1:udp:1853824767:172.17.0.x:53680:prflx::0:9Yek:KGAQ7aACX27wcKSVbJ8mYq0M:1:0:0]
+(connection.cc:723): Conn[68006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:Zw2iFTM2:1:0:local:udp:172.17.0.x:53662->E65CKzQn:1:1853824767:prflx:udp:172.17.0.x:53680|CR-W|-|0|0|7962116751024340479|-]: Sent STUN BINDING response, to=172.17.0.x:53680, id=2b7a31444e4f4a796c415550
+(p2p_transport_channel.cc:1817): Channel[0|1|R_]: Transport channel state changed from 0 to 2
+(jsep_transport_controller.cc:1421): 0 Transport 1 state changed. Check if state is complete.
+(jsep_transport_controller.cc:1421): 0 Transport 1 state changed. Check if state is complete.
+(p2p_transport_channel.cc:1616): Channel[0|1|R_]: Have a pingable connection for the first time; starting to ping.
+(basic_ice_controller.cc:229): Selecting connection for triggered check: Conn[68006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:Zw2iFTM2:1:0:local:udp:172.17.0.x:53662->E65CKzQn:1:1853824767:prflx:udp:172.17.0.x:53680|CR-W|-|0|0|7962116751024340479|-]
+(channel.cc:965): Changing video state, send=0
+(connection.cc:1167): Conn[68006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:Zw2iFTM2:1:0:local:udp:172.17.0.x:53662->E65CKzQn:1:1853824767:prflx:udp:172.17.0.x:53680|CR-W|-|0|0|7962116751024340479|-]: Sent STUN BINDING request, id=7a374f344564564a6f6f5545, use_candidate=1, nomination=0
+(peer_connection.cc:4794): Session: 7784887155308733780 Old state: kHaveLocalOffer New state: kStable
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[6802d150::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(channel.cc:881): Setting remote voice description
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[6802d150:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(webrtc_voice_engine.cc:1311): WebRtcVoiceMediaChannel::SetSendParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}], extmap-allow-mixed: false, max_bandwidth_bps: -1, mid: 0, options: AudioOptions {}}
+(basic_port_allocator.cc:924): Port[6802d150:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:52779:local::0:1/Dd:uTyiL/vsbJXx+m5bc4GC5wkt:1:0:0]
+(basic_port_allocator.cc:957): Port[6802d150:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 828680626, extmap-allow-mixed: false, extensions: [], c_name: v7eRZE5Zyj0Rssl1}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: 32000, max_bitrate_bps: 32000, send_codec_spec: {nack_enabled: false, transport_cc_enabled: true, cng_payload_type: <unset>, payload_type: 111, format: {name: opus, clockrate_hz: 48000, num_channels: 2, parameters: {minptime: 10, useinbandfec: 1}}}}
+(basic_port_allocator.cc:1065): Port[6802d150:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(dtls_transport.cc:577): DtlsTransport[0|1|__]: Packet received before DTLS started.
+(dtls_transport.cc:586): DtlsTransport[0|1|__]: Caching DTLS ClientHello packet until DTLS is started.
+(webrtc_voice_engine.cc:1712): Recreate all the receive streams because the send codec has changed.
+(connection.cc:1082): Conn[68006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:Zw2iFTM2:1:0:local:udp:172.17.0.x:53662->E65CKzQn:1:1853824767:prflx:udp:172.17.0.x:53680|CR-I|-|0|0|7962116751024340479|-]: Received STUN BINDING response, id=7a374f344564564a6f6f5545, code=0, rtt=3, pings_since_last_response=7a374f344564564a6f6f5545 
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 828680626, extmap-allow-mixed: false, extensions: [{uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}], c_name: v7eRZE5Zyj0Rssl1}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: 32000, max_bitrate_bps: 32000, send_codec_spec: {nack_enabled: false, transport_cc_enabled: true, cng_payload_type: <unset>, payload_type: 111, format: {name: opus, clockrate_hz: 48000, num_channels: 2, parameters: {minptime: 10, useinbandfec: 1}}}}
+(basic_port_allocator.cc:1140): All candidates gathered for 0:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 0, component 1 gathering complete
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 828680626, extmap-allow-mixed: false, extensions: [{uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}], c_name: v7eRZE5Zyj0Rssl1}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: 32000, max_bitrate_bps: 32000, send_codec_spec: {nack_enabled: false, transport_cc_enabled: true, cng_payload_type: <unset>, payload_type: 111, format: {name: opus, clockrate_hz: 48000, num_channels: 2, parameters: {minptime: 10, useinbandfec: 1}}}}
+(p2p_transport_channel.cc:275): Switching selected connection due to: candidate pair state changed
+(webrtc_voice_engine.cc:2169): WebRtcVoiceMediaChannel::SetMaxSendBitrate.
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(p2p_transport_channel.cc:1731): Channel[0|1|R_]: New selected connection: Conn[68006b40:0:Net[eth0:172.17.0.x/16:Ethernet:id=1]:Zw2iFTM2:1:0:local:udp:172.17.0.x:53662->E65CKzQn:1:1853824767:prflx:udp:172.17.0.x:53680|CRWS|S|0|0|7962116751024340479|3]
+(channel.cc:352): Network route was changed.
+(channel.cc:352): Network route was changed.
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:1859): AddRecvStream: {id:audio_label;ssrcs:[830866052];ssrc_groups:;cname:x2qwrsyFOuldt4Rg;stream_ids:stream_id;}
+(dtls_transport.cc:828): DtlsTransport[0|1|__]: configuring DTLS handshake timeout 50 based on ICE RTT 3
+(openssl_stream_adapter.cc:793): BeginSSL with peer.
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(dtls_transport.cc:733): DtlsTransport[0|1|__]: DtlsTransport: Started DTLS handshake
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=true, enable_rtx_handling=false
+(srtp_transport.cc:366): The params in SRTP transport are reset.
+(dtls_transport.cc:739): DtlsTransport[0|1|__]: Handling cached DTLS ClientHello packet.
+(audio_receive_stream.cc:123): AudioReceiveStream: 830866052
+(audio_receive_stream.cc:380): AudioReceiveStream::ConfigureStream: {rtp: {remote_ssrc: 830866052, local_ssrc: 828680626, transport_cc: on, nack: {rtp_history_ms: 0}, extensions: [{uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}]}, rtcp_send_transport: (Transport), sync_group: stream_id}
+(jsep_transport_controller.cc:1421): 0 Transport 1 state changed. Check if state is complete.
+(channel.cc:681): Add remote ssrc: 830866052
+(channel.cc:816): Changing voice state, recv=1 send=0
+(rtp_transport_controller_send.cc:295): Network route changed on transport 0: new_route = [ connected: 1 local: [ 1/1 Ethernet turn: 0 ] remote: [ 1/1 Ethernet turn: 0 ] packet_overhead_bytes: 28 ]
+(openssl_stream_adapter.cc:1074): Accepted peer certificate.
+(channel.cc:1064): Setting remote video description
+(webrtc_video_engine.cc:808): SetSendParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], conference_mode: no, extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}], extmap-allow-mixed: false, max_bandwidth_bps: -1, mid: 1}
+(dtls_transport.cc:661): DtlsTransport[0|1|__]: DTLS handshake complete.
+(webrtc_video_engine.cc:751): WebRTC-FlexFEC-03 field trial is not enabled.
+(webrtc_video_engine.cc:816): Negotiated codec: VideoCodec[96:VP8]
+(webrtc_video_engine.cc:816): Negotiated codec: VideoCodec[98:VP9]
+(webrtc_video_engine.cc:816): Negotiated codec: VideoCodec[100:VP9]
+(webrtc_video_engine.cc:816): Negotiated codec: VideoCodec[127:AV1X]
+(jsep_transport_controller.cc:1344):  Transport 0 writability changed to 1.
+(webrtc_video_engine.cc:2142): RecreateWebRtcStream (send) because of SetCodec.
+(dtls_srtp_transport.cc:220): Extracting keys from transport: 0
+(alr_experiment.cc:79): Using ALR experiment settings: pacing factor: 1, max pacer queue length: 2875, ALR bandwidth usage percent: 80, ALR start budget level percent: 40, ALR end budget level percent: -60, ALR experiment group ID: 3
+(video_stream_encoder.cc:1928): Automatic animation detection experiment is disabled.
+(balanced_degradation_settings.cc:96): Unsupported size, value ignored.
+(balanced_degradation_settings.cc:96): Unsupported size, value ignored.
+(srtp_transport.cc:311): SRTP activated with negotiated parameters: send cipher_suite 1 recv cipher_suite 1
+(channel.cc:537): Channel writable (0) for the first time
+(channel.cc:537): Channel writable (1) for the first time
+(video_send_stream_impl.cc:231): VideoSendStreamInternal: {encoder_settings: { experiment_cpu_load_estimator: off}}, rtp: {ssrcs: [3140612431], rids: [], mid: '1', rtcp_mode: RtcpMode::kReducedSize, max_packet_size: 1200, extmap-allow-mixed: false, extensions: [{uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}], lntf: {enabled: false}, nack: {rtp_history_ms: 1000}, ulpfec: {ulpfec_payload_type: 124, red_payload_type: 125, red_rtx_payload_type: 122}, payload_name: VP8, payload_type: 96, raw_payload: false, flexfec: {payload_type: -1, ssrc: 0, protected_media_ssrcs: []}, rtx: {ssrcs: [2268486335], payload_type: 97}, c_name: v7eRZE5Zyj0Rssl1}, rtcp_report_interval_ms: 1000, send_transport: (Transport), render_delay_ms: 0, target_delay_ms: 0, suspend_below_min_bitrate: off}
+(video_stream_encoder.cc:419): ConfigureEncoder requested.
+(video_send_stream.cc:177): VideoSendStream::Stop
+(webrtc_video_engine.cc:977): SetFeedbackOptions on all the receive streams because the send codec or RTCP mode has changed.
+(video_send_stream_impl.cc:386): VideoSendStream::Stop
+(webrtc_video_engine.cc:1383): AddRecvStream: {id:video_label;ssrcs:[427871326,1010079456];ssrc_groups:{semantics:FID;ssrcs:[427871326,1010079456]};cname:x2qwrsyFOuldt4Rg;stream_ids:stream_id;}
+(video_receive_stream2.cc:228): VideoReceiveStream2: {decoders: [{payload_type: 96, payload_name: VP8, codec_params: {}}, {payload_type: 98, payload_name: VP9, codec_params: {profile-id: 0}}, {payload_type: 100, payload_name: VP9, codec_params: {profile-id: 2}}, {payload_type: 127, payload_name: AV1X, codec_params: {}}], rtp: {remote_ssrc: 427871326, local_ssrc: 3140612431, rtcp_mode: RtcpMode::kReducedSize, rtcp_xr: {receiver_reference_time_report: off}, transport_cc: on, lntf: {enabled: false}, nack: {rtp_history_ms: 1000}, ulpfec_payload_type: 124, red_type: 125, rtx_ssrc: 1010079456, rtx_payload_types: {97 (pt) -> 96 (apt), 99 (pt) -> 98 (apt), 101 (pt) -> 100 (apt), 122 (pt) -> 125 (apt), 123 (pt) -> 127 (apt), }, raw_payload_types: {}, extensions: [{uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}]}, renderer: (renderer), render_delay_ms: 10, sync_group: stream_id, target_delay_ms: 0}
+(channel.cc:681): Add remote ssrc: 427871326
+(video_send_stream.cc:148): UpdateActiveSimulcastLayers: {1}
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 0 bps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 10000 kbps
+(channel.cc:965): Changing video state, send=1
+(thread.cc:668): Message took 57ms to dispatch. Posted from: PostTask@../../rtc_base/thread.cc:955
+(peer_connection.cc:4698): Changing IceConnectionState 0 => 1
+(peer_connection.cc:5950): Non-rejected SCTP m= section is needed to get the SSL Role of the SCTP transport.
+(peer_connection.cc:3254): Processing the MSIDs for MID=0 (streams=[stream_id]).
+(call.cc:1056): UpdateAggregateNetworkState: aggregate_state change to up
+(peer_connection.cc:3265): Processing the addition of a remote track for MID=0.
+(rtp_transceiver.cc:259): Changing transceiver (MID=0) current direction from <not set> to kSendRecv.
+(rtp_transport_controller_send.cc:599): Creating fallback congestion controller
+(alpha_cc_network_control.cc:61): Using AlphaRTC
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 32 kbps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 10032 kbps
+(bitrate_allocator.cc:394): AlphaRTC: Current BWE 300000
+(video_stream_encoder.cc:1698): Video suspend state changed to: not suspended
+(channel.cc:816): Changing voice state, recv=1 send=1
+(video_send_stream.cc:148): UpdateActiveSimulcastLayers: {1}
+(channel.cc:965): Changing video state, send=1
+(webrtc_voice_engine.cc:1959): SetOutputVolume() to 1 for recv stream with ssrc 830866052
+(peer_connection.cc:3254): Processing the MSIDs for MID=1 (streams=[stream_id]).
+(peer_connection.cc:3265): Processing the addition of a remote track for MID=1.
+(rtp_transceiver.cc:259): Changing transceiver (MID=1) current direction from <not set> to kSendRecv.
+(webrtc_video_engine.cc:3331): Absent receive stream; ignoring clearing encoded frame sink for ssrc 0
+(webrtc_video_engine.cc:1528): SetSink: ssrc:427871326 (ptr)
+(conductor.cc:321): OnAddTrack bc0ea74e-e1da-4790-87df-a572a33fb8ed
+(conductor.cc:321): OnAddTrack 61ee2a29-4c79-4ce9-9d45-e513eedc379c
+(peer_connection.cc:4717): Changing standardized IceConnectionState 0 => 1
+(conductor.cc:333): OnIceCandidate 0
+(peer_connection.cc:4717): Changing standardized IceConnectionState 1 => 2
+(peer_connection.cc:6328): Changing to ICE completed state because all transports are complete.
+(peer_connection.cc:4698): Changing IceConnectionState 1 => 2
+(peer_connection.cc:4698): Changing IceConnectionState 2 => 3
+(peer_connection.cc:4717): Changing standardized IceConnectionState 2 => 3
+(conductor.cc:68): OnSuccess
+(conductor.cc:437):  Received candidate :{
+   "candidate" : "candidate:4112619227 1 udp 2122260223 172.17.0.2 53680 typ host generation 0 ufrag 9Yek network-id 1",
+   "sdpMLineIndex" : 0,
+   "sdpMid" : "0"
+}
+
+(rtp_sender_audio.cc:309): First audio RTP packet sent to pacer
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=640x360, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 640x360 fps: 60 min_kbps: 30 target_kbps: 1700 max_kbps: 1700 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(quality_scaler.cc:284): QP thresholds: low: 29, high: 95
+(video_stream_encoder.cc:1123): Dropping frame. Too large for target bitrate.
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 62 kbps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 1732 kbps
+(video_stream_adapter.cc:262): Scaling down resolution, max pixels: 138240
+(video_stream_adapter.cc:262): Scaling down resolution, max pixels: 138240
+(video_stream_encoder_resource_manager.cc:679): Downgrade counts: fps: {cpu:0quality:0}, resolution {cpu:0quality:1}
+(video_adapter.cc:277): Frame size changed: scaled 1 / out 2 / in 2 Changes: 1 Input: 640x360 Scale: 3/4 Output: 480x270 fps: 60/-1 alignment: 1
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=480x270, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 480x270 fps: 60 min_kbps: 30 target_kbps: 1700 max_kbps: 1700 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(video_stream_encoder.cc:1123): Dropping frame. Too large for target bitrate.
+(video_stream_adapter.cc:262): Scaling down resolution, max pixels: 77760
+(video_stream_adapter.cc:262): Scaling down resolution, max pixels: 77760
+(video_stream_encoder_resource_manager.cc:679): Downgrade counts: fps: {cpu:0quality:0}, resolution {cpu:0quality:2}
+(video_adapter.cc:277): Frame size changed: scaled 2 / out 3 / in 3 Changes: 2 Input: 640x360 Scale: 1/2 Output: 320x180 fps: 60/-1 alignment: 1
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=320x180, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 320x180 fps: 60 min_kbps: 30 target_kbps: 600 max_kbps: 600 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 62 kbps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 632 kbps
+(video_stream_encoder.cc:1210): Encoder settings changed from EncoderInfo { ScalingSettings { min_pixels_per_frame = 57600 }, requested_resolution_alignment = 1, supports_native_handle = 0, implementation_name = 'unknown', has_trusted_rate_controller = 0, is_hardware_accelerated = 1, has_internal_source = 0, fps_allocation = [[ 1] ], resolution_bitrate_limits = [] , supports_simulcast = 0} to EncoderInfo { ScalingSettings { Thresholds { low = 29, high = 95}, min_pixels_per_frame = 57600 }, requested_resolution_alignment = 1, supports_native_handle = 0, implementation_name = 'libvpx', has_trusted_rate_controller = 0, is_hardware_accelerated = 0, has_internal_source = 0, fps_allocation = [[ 1] ], resolution_bitrate_limits = [] , supports_simulcast = 1}
+(rtp_sender_video.cc:616): Sent first RTP packet of the first video frame (pre-pacer)
+(rtp_sender_video.cc:620): Sent last RTP packet of the first video frame (pre-pacer)
+(video_send_stream_impl.cc:465): SignalEncoderActive, Encoder is active.
+(quality_scaler.cc:378): Checking average QP 8 (8).
+(video_stream_adapter.cc:275): Scaling up resolution, max pixels: 230400
+(video_stream_adapter.cc:275): Scaling up resolution, max pixels: 230400
+(video_stream_encoder_resource_manager.cc:679): Downgrade counts: fps: {cpu:0quality:0}, resolution {cpu:0quality:1}
+(video_adapter.cc:277): Frame size changed: scaled 121 / out 122 / in 122 Changes: 3 Input: 640x360 Scale: 3/4 Output: 480x270 fps: 60/-1 alignment: 1
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=480x270, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 480x270 fps: 60 min_kbps: 30 target_kbps: 1700 max_kbps: 1700 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 62 kbps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 1732 kbps
+(bitrate_allocator.cc:394): AlphaRTC: Current BWE 300000
+(remote_ntp_time_estimator.cc:86): RTP timestamp: 2661138634 in NTP clock: 3986100691409 estimated time in receiver NTP clock: 3986100691410
+(quality_scaler.cc:378): Checking average QP 13 (13).
+(video_stream_adapter.cc:400): Removing resolution down-scaling setting.
+(video_stream_adapter.cc:275): Scaling up resolution, max pixels: 2147483647
+(video_stream_adapter.cc:275): Scaling up resolution, max pixels: 2147483647
+(video_stream_encoder_resource_manager.cc:679): Downgrade counts: fps: {cpu:0quality:0}, resolution {cpu:0quality:0}
+(video_adapter.cc:277): Frame size changed: scaled 180 / out 182 / in 182 Changes: 4 Input: 640x360 Scale: 1/1 Output: 640x360 fps: 60/-1 alignment: 1
+(video_stream_encoder.cc:1070): Video frame parameters changed: dimensions=640x360, texture=0.
+(video_stream_encoder.cc:609): ReconfigureEncoder:
+Simulcast streams:
+0: 640x360 fps: 60 min_kbps: 30 target_kbps: 1700 max_kbps: 1700 max_fps: 60 max_qp: 56 num_tl: 1 active: true
+
+(quality_scaler.cc:378): Checking average QP 21 (21).
+(quality_scaler.cc:378): Checking average QP 2 (2).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(quality_scaler.cc:378): Checking average QP 3 (3).
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 30 kbps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 1700 kbps
+(bitrate_allocator.cc:394): AlphaRTC: Current BWE 300000
+(webrtc_voice_engine.cc:1959): SetOutputVolume() to 0 for recv stream with ssrc 830866052
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 3140612431, options: nullptr, source = nullptr)
+(webrtc_video_engine.cc:1528): SetSink: ssrc:427871326 nullptr
+(channel.cc:517): Channel disabled
+(video_send_stream.cc:177): VideoSendStream::Stop
+(channel.cc:965): Changing video state, send=0
+(video_send_stream_impl.cc:386): VideoSendStream::Stop
+(video_send_stream.cc:177): VideoSendStream::Stop
+(rtp_rtcp_impl.cc:312): Failed to send RTCP BYE
+(bitrate_allocator.cc:523): UpdateAllocationLimits : total_requested_min_bitrate: 0 bps, total_requested_padding_bitrate: 0 bps, total_requested_max_bitrate: 0 bps
+(video_send_stream_impl.cc:386): VideoSendStream::Stop
+(video_send_stream_impl.cc:386): VideoSendStream::Stop
+(video_stream_encoder.cc:1698): Video suspend state changed to: suspended
+(video_send_stream_impl.cc:311): ~VideoSendStreamInternal: {encoder_settings: { experiment_cpu_load_estimator: off}}, rtp: {ssrcs: [3140612431], rids: [], mid: '1', rtcp_mode: RtcpMode::kReducedSize, max_packet_size: 1200, extmap-allow-mixed: false, extensions: [{uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}], lntf: {enabled: false}, nack: {rtp_history_ms: 1000}, ulpfec: {ulpfec_payload_type: 124, red_payload_type: 125, red_rtx_payload_type: 122}, payload_name: VP8, payload_type: 96, raw_payload: false, flexfec: {payload_type: -1, ssrc: 0, protected_media_ssrcs: []}, rtx: {ssrcs: [2268486335], payload_type: 97}, c_name: v7eRZE5Zyj0Rssl1}, rtcp_report_interval_ms: 1000, send_transport: (Transport), render_delay_ms: 0, target_delay_ms: 0, suspend_below_min_bitrate: off}
+(send_statistics_proxy.cc:667): WebRTC.Video.InputWidthInPixels 532
+WebRTC.Video.InputHeightInPixels 299
+WebRTC.Video.InputFramesPerSecond periodic_samples:7, {min:30, avg:30, max:31}
+WebRTC.Video.SentWidthInPixels 544
+WebRTC.Video.SentHeightInPixels 306
+WebRTC.Video.SentFramesPerSecond periodic_samples:7, {min:30, avg:30, max:30}
+WebRTC.Video.SentToInputFpsRatioPercent 100
+WebRTC.Video.EncodeTimeInMs 1
+WebRTC.Video.KeyFramesSentInPermille 7
+WebRTC.Video.QualityLimitedResolutionInPercent 40
+WebRTC.Video.SentPacketsLostInPercent 0
+WebRTC.Video.NumberOfPauseEvents 0
+WebRTC.Video.PausedTimeInPercent 0
+WebRTC.Video.BitrateSentInBps periodic_samples:7, {min:362016, avg:746704, max:1017248}
+WebRTC.Video.MediaBitrateSentInBps periodic_samples:7, {min:350528, avg:727472, max:992384}
+WebRTC.Video.PaddingBitrateSentInBps periodic_samples:7, {min:0, avg:0, max:0}
+WebRTC.Video.RetransmittedBitrateSentInBps periodic_samples:7, {min:0, avg:0, max:0}
+WebRTC.Video.FecBitrateSentInBps periodic_samples:7, {min:0, avg:0, max:0}
+Frames encoded 440
+WebRTC.Video.DroppedFrames.Capturer 0
+WebRTC.Video.DroppedFrames.EncoderQueue 2
+WebRTC.Video.DroppedFrames.Encoder 2
+WebRTC.Video.DroppedFrames.Ratelimiter 0
+WebRTC.Video.DroppedFrames.CongestionWindow 0
+(video_receive_stream2.cc:270): ~VideoReceiveStream2: {decoders: [{payload_type: 96, payload_name: VP8, codec_params: {}}, {payload_type: 98, payload_name: VP9, codec_params: {profile-id: 0}}, {payload_type: 100, payload_name: VP9, codec_params: {profile-id: 2}}, {payload_type: 127, payload_name: AV1X, codec_params: {}}], rtp: {remote_ssrc: 427871326, local_ssrc: 3140612431, rtcp_mode: RtcpMode::kReducedSize, rtcp_xr: {receiver_reference_time_report: off}, transport_cc: on, lntf: {enabled: false}, nack: {rtp_history_ms: 1000}, ulpfec_payload_type: 124, red_type: 125, rtx_ssrc: 1010079456, rtx_payload_types: {97 (pt) -> 96 (apt), 99 (pt) -> 98 (apt), 101 (pt) -> 100 (apt), 122 (pt) -> 125 (apt), 123 (pt) -> 127 (apt), }, raw_payload_types: {}, extensions: [{uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}]}, renderer: (renderer), render_delay_ms: 10, sync_group: stream_id, target_delay_ms: 0}
+(receive_statistics_proxy2.cc:495): Frames decoded 0
+WebRTC.Video.DroppedFrames.Receiver 0
+
+(video_render_frames.cc:47): WebRTC.Video.DroppedFrames.RenderQueue 0
+(packet_router.cc:149): Failed to send packet, matching RTP module not found or transport error. SSRC = 3140612431, sequence number 26081
+(channel.cc:159): Destroyed channel: 1
+(channel.cc:517): Channel disabled
+(channel.cc:816): Changing voice state, recv=0 send=0
+(webrtc_voice_engine.cc:1833): RemoveSendStream: 828680626
+(audio_send_stream.cc:176): ~AudioSendStream: 828680626
+(webrtc_voice_engine.cc:1905): RemoveRecvStream: 830866052
+(call.cc:1056): UpdateAggregateNetworkState: aggregate_state change to down
+(audio_receive_stream.cc:144): ~AudioReceiveStream: 830866052
+(pacing_controller.cc:155): PacedSender paused.
+(channel.cc:159): Destroyed channel: 0
+(control_handler.cc:78): Bitrate estimate state changed, BWE: 300 kbps.
+(peer_connection.cc:1077): Session: 7784887155308733780 is destroyed.
+(openssl_stream_adapter.cc:912): Cleanup
+(call.cc:552): WebRTC.Call.EstimatedSendBitrateInKbps, periodic_samples:7, {min:650, avg:650, max:650}
+(call.cc:560): WebRTC.Call.PacerBitrateInKbps, periodic_samples:7, {min:650, avg:650, max:650}
+(call.cc:590): WebRTC.Call.AudioBitrateReceivedInBps, periodic_samples:7, {min:23368, avg:23704, max:24296}
+(call.cc:598): WebRTC.Call.RtcpBitrateReceivedInBps, periodic_samples:7, {min:6688, avg:7392, max:7808}
+(call.cc:606): WebRTC.Call.BitrateReceivedInBps, periodic_samples:7, {min:30456, avg:31040, max:31792}
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(send_delay_stats.cc:49): WebRTC.Video.SendDelayInMs, periodic_samples:7, {min:0, avg:0, max:0}
+(dtmf_sender.cc:225): The Dtmf provider is deleted. Clear the sending queue.
+(webrtc_video_engine.cc:576): WebRtcVideoEngine::~WebRtcVideoEngine
+(webrtc_voice_engine.cc:214): WebRtcVoiceEngine::~WebRtcVoiceEngine

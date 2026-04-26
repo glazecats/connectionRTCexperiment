@@ -1,0 +1,1619 @@
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0xe80717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:70): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(openssl_certificate.cc:109): Returning certificate
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport f0003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport f00061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: k6a6 pwd: hMkHXiYSJuRZZqOC1AoLyWCI on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: k6a6 pwd: hMkHXiYSJuRZZqOC1AoLyWCI on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 2986934034058402794 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[3813885363];ssrc_groups:;cname:As5+cRGg3/tT7IAf;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 3813885363
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 3813885363, extmap-allow-mixed: false, extensions: [], c_name: As5+cRGg3/tT7IAf}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 3813885363
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[1192489009,2336045764];ssrc_groups:{semantics:FID;ssrcs:[1192489009,2336045764]};cname:As5+cRGg3/tT7IAf;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 1192489009
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 1192489009, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[f002b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[f002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[f002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:54763:local::0:k6a6:hMkHXiYSJuRZZqOC1AoLyWCI:1:0:0]
+(basic_port_allocator.cc:957): Port[f002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[f002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[f002d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[f002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[f002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:48924:local::0:k6a6:hMkHXiYSJuRZZqOC1AoLyWCI:1:0:0]
+(basic_port_allocator.cc:957): Port[f002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[f002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[f002ed60::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[f002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[f002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:52351:local::0:k6a6:hMkHXiYSJuRZZqOC1AoLyWCI:1:0:0]
+(basic_port_allocator.cc:957): Port[f002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[f002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[f00303a0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[f00303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[f00303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:33165:local::0:k6a6:hMkHXiYSJuRZZqOC1AoLyWCI:1:0:0]
+(basic_port_allocator.cc:957): Port[f00303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[f00303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 1192489009, options: nullptr, source = nullptr)
+(channel.cc:159): Destroyed channel: 1
+(webrtc_voice_engine.cc:1833): RemoveSendStream: 3813885363
+(audio_send_stream.cc:176): ~AudioSendStream: 3813885363
+(channel.cc:159): Destroyed channel: 0
+(peer_connection.cc:1077): Session: 2986934034058402794 is destroyed.
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(dtmf_sender.cc:225): The Dtmf provider is deleted. Clear the sending queue.
+(webrtc_video_engine.cc:576): WebRtcVideoEngine::~WebRtcVideoEngine
+(webrtc_voice_engine.cc:214): WebRtcVoiceEngine::~WebRtcVoiceEngine
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0xa40717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:70): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(openssl_certificate.cc:109): Returning certificate
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport ac003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport ac0061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: GmxE pwd: ronhEmhwBXr3XA7lajNRFMfL on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: GmxE pwd: ronhEmhwBXr3XA7lajNRFMfL on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 7018956466207911692 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[3115673560];ssrc_groups:;cname:tyWAlCdKm+Dxr5SK;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 3115673560
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 3115673560, extmap-allow-mixed: false, extensions: [], c_name: tyWAlCdKm+Dxr5SK}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 3115673560
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[2665185123,49599597];ssrc_groups:{semantics:FID;ssrcs:[2665185123,49599597]};cname:tyWAlCdKm+Dxr5SK;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 2665185123
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 2665185123, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[ac02b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[ac02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[ac02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:44322:local::0:GmxE:ronhEmhwBXr3XA7lajNRFMfL:1:0:0]
+(basic_port_allocator.cc:957): Port[ac02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[ac02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[ac02d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[ac02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[ac02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:47145:local::0:GmxE:ronhEmhwBXr3XA7lajNRFMfL:1:0:0]
+(basic_port_allocator.cc:957): Port[ac02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[ac02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[ac02ed60::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[ac02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[ac02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:45837:local::0:GmxE:ronhEmhwBXr3XA7lajNRFMfL:1:0:0]
+(basic_port_allocator.cc:957): Port[ac02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[ac02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(conductor.cc:333): OnIceCandidate 0
+(port.cc:186): Port[ac0303a0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[ac0303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[ac0303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:43553:local::0:GmxE:ronhEmhwBXr3XA7lajNRFMfL:1:0:0]
+(basic_port_allocator.cc:957): Port[ac0303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[ac0303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 2665185123, options: nullptr, source = nullptr)
+(channel.cc:159): Destroyed channel: 1
+(webrtc_voice_engine.cc:1833): RemoveSendStream: 3115673560
+(audio_send_stream.cc:176): ~AudioSendStream: 3115673560
+(channel.cc:159): Destroyed channel: 0
+(peer_connection.cc:1077): Session: 7018956466207911692 is destroyed.
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(dtmf_sender.cc:225): The Dtmf provider is deleted. Clear the sending queue.
+(webrtc_video_engine.cc:576): WebRtcVideoEngine::~WebRtcVideoEngine
+(webrtc_voice_engine.cc:214): WebRtcVoiceEngine::~WebRtcVoiceEngine
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0x340717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:70): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(openssl_certificate.cc:109): Returning certificate
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport 3c003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport 3c0061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: SL0j pwd: 1ULTAtU6roJdHPxgnolmH7yI on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: SL0j pwd: 1ULTAtU6roJdHPxgnolmH7yI on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 463409636860141139 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[2142909601];ssrc_groups:;cname:NGcEePxK5WF5s2B6;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 2142909601
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 2142909601, extmap-allow-mixed: false, extensions: [], c_name: NGcEePxK5WF5s2B6}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 2142909601
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[3382505848,318119138];ssrc_groups:{semantics:FID;ssrcs:[3382505848,318119138]};cname:NGcEePxK5WF5s2B6;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 3382505848
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 3382505848, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[3c02b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[3c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[3c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:38879:local::0:SL0j:1ULTAtU6roJdHPxgnolmH7yI:1:0:0]
+(basic_port_allocator.cc:957): Port[3c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[3c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[3c02d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[3c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[3c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:56396:local::0:SL0j:1ULTAtU6roJdHPxgnolmH7yI:1:0:0]
+(basic_port_allocator.cc:957): Port[3c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[3c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[3c02ed60::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[3c02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[3c02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:35585:local::0:SL0j:1ULTAtU6roJdHPxgnolmH7yI:1:0:0]
+(basic_port_allocator.cc:957): Port[3c02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[3c02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[3c0303a0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[3c0303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[3c0303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:36641:local::0:SL0j:1ULTAtU6roJdHPxgnolmH7yI:1:0:0]
+(basic_port_allocator.cc:957): Port[3c0303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[3c0303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(basic_port_allocator.cc:924): Port[3c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:369102903:1:udp:1686052607:103.151.173.x:61185:stun:172.17.0.2:38879:SL0j:1ULTAtU6roJdHPxgnolmH7yI:1:0:0]
+(basic_port_allocator.cc:1065): Port[3c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1140): All candidates gathered for 0:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 0, component 1 gathering complete
+(basic_port_allocator.cc:924): Port[3c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:369102903:1:udp:1686052607:103.151.173.x:58114:stun:172.17.0.2:56396:SL0j:1ULTAtU6roJdHPxgnolmH7yI:1:0:0]
+(basic_port_allocator.cc:1065): Port[3c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(basic_port_allocator.cc:1140): All candidates gathered for 1:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 1, component 1 gathering complete
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 3382505848, options: nullptr, source = nullptr)
+(channel.cc:159): Destroyed channel: 1
+(webrtc_voice_engine.cc:1833): RemoveSendStream: 2142909601
+(audio_send_stream.cc:176): ~AudioSendStream: 2142909601
+(channel.cc:159): Destroyed channel: 0
+(peer_connection.cc:1077): Session: 463409636860141139 is destroyed.
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(dtmf_sender.cc:225): The Dtmf provider is deleted. Clear the sending queue.
+(webrtc_video_engine.cc:576): WebRtcVideoEngine::~WebRtcVideoEngine
+(webrtc_voice_engine.cc:214): WebRtcVoiceEngine::~WebRtcVoiceEngine
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0x500717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:70): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(openssl_certificate.cc:109): Returning certificate
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport 58003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport 580061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: tZgr pwd: TB65KT4rpjjfgEwcHjmK7PjL on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: tZgr pwd: TB65KT4rpjjfgEwcHjmK7PjL on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 3452697679655121648 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[4278288933];ssrc_groups:;cname:cMoFyT3KCHGf2tLL;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 4278288933
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 4278288933, extmap-allow-mixed: false, extensions: [], c_name: cMoFyT3KCHGf2tLL}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 4278288933
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[616467603,3335411975];ssrc_groups:{semantics:FID;ssrcs:[616467603,3335411975]};cname:cMoFyT3KCHGf2tLL;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 616467603
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 616467603, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[5802b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[5802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[5802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:35273:local::0:tZgr:TB65KT4rpjjfgEwcHjmK7PjL:1:0:0]
+(basic_port_allocator.cc:957): Port[5802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[5802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[5802d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[5802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[5802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:38448:local::0:tZgr:TB65KT4rpjjfgEwcHjmK7PjL:1:0:0]
+(basic_port_allocator.cc:957): Port[5802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[5802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[5802ed60::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[5802ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[5802ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:57037:local::0:tZgr:TB65KT4rpjjfgEwcHjmK7PjL:1:0:0]
+(basic_port_allocator.cc:957): Port[5802ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[5802ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[580303a0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[580303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[580303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:58691:local::0:tZgr:TB65KT4rpjjfgEwcHjmK7PjL:1:0:0]
+(basic_port_allocator.cc:957): Port[580303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[580303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(basic_port_allocator.cc:924): Port[5802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:369102903:1:udp:1686052607:103.151.173.x:43707:stun:172.17.0.2:38448:tZgr:TB65KT4rpjjfgEwcHjmK7PjL:1:0:0]
+(basic_port_allocator.cc:1065): Port[5802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(basic_port_allocator.cc:1140): All candidates gathered for 1:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 1, component 1 gathering complete
+(basic_port_allocator.cc:924): Port[5802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:369102903:1:udp:1686052607:103.151.173.x:44848:stun:172.17.0.2:35273:tZgr:TB65KT4rpjjfgEwcHjmK7PjL:1:0:0]
+(basic_port_allocator.cc:1065): Port[5802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1140): All candidates gathered for 0:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 0, component 1 gathering complete
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 616467603, options: nullptr, source = nullptr)
+(channel.cc:159): Destroyed channel: 1
+(webrtc_voice_engine.cc:1833): RemoveSendStream: 4278288933
+(audio_send_stream.cc:176): ~AudioSendStream: 4278288933
+(channel.cc:159): Destroyed channel: 0
+(peer_connection.cc:1077): Session: 3452697679655121648 is destroyed.
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(dtmf_sender.cc:225): The Dtmf provider is deleted. Clear the sending queue.
+(webrtc_video_engine.cc:576): WebRtcVideoEngine::~WebRtcVideoEngine
+(webrtc_voice_engine.cc:214): WebRtcVoiceEngine::~WebRtcVoiceEngine
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0xc40717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:70): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(openssl_certificate.cc:109): Returning certificate
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport cc003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport cc0061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: 4Ggu pwd: cSBaAQZpMMZgoNte5p4c4r7c on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: 4Ggu pwd: cSBaAQZpMMZgoNte5p4c4r7c on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 9070576746095766749 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[2612524414];ssrc_groups:;cname:O8CrMjev3jfsDoRa;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 2612524414
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 2612524414, extmap-allow-mixed: false, extensions: [], c_name: O8CrMjev3jfsDoRa}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 2612524414
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[134398555,3889134613];ssrc_groups:{semantics:FID;ssrcs:[134398555,3889134613]};cname:O8CrMjev3jfsDoRa;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 134398555
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 134398555, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[cc02b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[cc02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[cc02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:59168:local::0:4Ggu:cSBaAQZpMMZgoNte5p4c4r7c:1:0:0]
+(basic_port_allocator.cc:957): Port[cc02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[cc02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[cc02d1d0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[cc02d1d0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[cc02d1d0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:45911:local::0:4Ggu:cSBaAQZpMMZgoNte5p4c4r7c:1:0:0]
+(basic_port_allocator.cc:957): Port[cc02d1d0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[cc02d1d0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[cc02ee00::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[cc02ee00:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[cc02ee00:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:40235:local::0:4Ggu:cSBaAQZpMMZgoNte5p4c4r7c:1:0:0]
+(basic_port_allocator.cc:957): Port[cc02ee00:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[cc02ee00:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[cc0304a0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[cc0304a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[cc0304a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:37947:local::0:4Ggu:cSBaAQZpMMZgoNte5p4c4r7c:1:0:0]
+(basic_port_allocator.cc:957): Port[cc0304a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[cc0304a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(stun_port.cc:96): Binding request timed out from 172.17.0.x:45911 (eth0)
+(basic_port_allocator.cc:1065): Port[cc02d1d0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(basic_port_allocator.cc:1140): All candidates gathered for 1:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 1, component 1 gathering complete
+(stun_port.cc:96): Binding request timed out from 172.17.0.x:59168 (eth0)
+(basic_port_allocator.cc:1065): Port[cc02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(basic_port_allocator.cc:1140): All candidates gathered for 0:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 0, component 1 gathering complete
+
+Traceback (most recent call last):
+  File "/usr/bin/peerconnection_serverless", line 23, in main
+    cmdinfer.main(app.stdout, app.stdin)
+  File "/usr/lib/python3/dist-packages/cmdinfer.py", line 37, in main
+    line = ifd.readline()
+KeyboardInterrupt
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0x700717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:70): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(openssl_certificate.cc:109): Returning certificate
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport 78003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport 780061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: 3dm+ pwd: kC5/mXQixCCj3pj1ccALKrE/ on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: 3dm+ pwd: kC5/mXQixCCj3pj1ccALKrE/ on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 1484755059749922815 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[1182490449];ssrc_groups:;cname:UZKpHufqAsSmD0Mp;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 1182490449
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 1182490449, extmap-allow-mixed: false, extensions: [], c_name: UZKpHufqAsSmD0Mp}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 1182490449
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[1578708756,401444839];ssrc_groups:{semantics:FID;ssrcs:[1578708756,401444839]};cname:UZKpHufqAsSmD0Mp;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 1578708756
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 1578708756, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[7802b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[7802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[7802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:41831:local::0:3dm+:kC5/mXQixCCj3pj1ccALKrE/:1:0:0]
+(basic_port_allocator.cc:957): Port[7802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[7802b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[7802d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[7802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[7802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:45003:local::0:3dm+:kC5/mXQixCCj3pj1ccALKrE/:1:0:0]
+(basic_port_allocator.cc:957): Port[7802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[7802d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[7802ed60::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[7802ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[7802ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:51381:local::0:3dm+:kC5/mXQixCCj3pj1ccALKrE/:1:0:0]
+(basic_port_allocator.cc:957): Port[7802ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[7802ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[780303a0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[780303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[780303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:38733:local::0:3dm+:kC5/mXQixCCj3pj1ccALKrE/:1:0:0]
+(basic_port_allocator.cc:957): Port[780303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[780303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 1578708756, options: nullptr, source = nullptr)
+(channel.cc:159): Destroyed channel: 1
+(webrtc_voice_engine.cc:1833): RemoveSendStream: 1182490449
+(audio_send_stream.cc:176): ~AudioSendStream: 1182490449
+(channel.cc:159): Destroyed channel: 0
+(peer_connection.cc:1077): Session: 1484755059749922815 is destroyed.
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(dtmf_sender.cc:225): The Dtmf provider is deleted. Clear the sending queue.
+(webrtc_video_engine.cc:576): WebRtcVideoEngine::~WebRtcVideoEngine
+(webrtc_voice_engine.cc:214): WebRtcVoiceEngine::~WebRtcVoiceEngine
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0x40717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:70): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(openssl_certificate.cc:109): Returning certificate
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport c003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport c0061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: lhyB pwd: WMuJnGJGPlb1kKyviuf226pY on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: lhyB pwd: WMuJnGJGPlb1kKyviuf226pY on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 337584701086211147 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[3594091930];ssrc_groups:;cname:hWM++ntVvIb3WelP;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 3594091930
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 3594091930, extmap-allow-mixed: false, extensions: [], c_name: hWM++ntVvIb3WelP}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 3594091930
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[977107859,651900651];ssrc_groups:{semantics:FID;ssrcs:[977107859,651900651]};cname:hWM++ntVvIb3WelP;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 977107859
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 977107859, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[c02b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:47041:local::0:lhyB:WMuJnGJGPlb1kKyviuf226pY:1:0:0]
+(basic_port_allocator.cc:957): Port[c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[c02d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:59133:local::0:lhyB:WMuJnGJGPlb1kKyviuf226pY:1:0:0]
+(basic_port_allocator.cc:957): Port[c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[c02ed60::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[c02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[c02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:53715:local::0:lhyB:WMuJnGJGPlb1kKyviuf226pY:1:0:0]
+(basic_port_allocator.cc:957): Port[c02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[c02ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(conductor.cc:333): OnIceCandidate 0
+(port.cc:186): Port[c030230::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[c030230:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[c030230:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:53219:local::0:lhyB:WMuJnGJGPlb1kKyviuf226pY:1:0:0]
+(basic_port_allocator.cc:957): Port[c030230:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[c030230:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(basic_port_allocator.cc:924): Port[c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:369102903:1:udp:1686052607:103.151.173.x:15202:stun:172.17.0.2:47041:lhyB:WMuJnGJGPlb1kKyviuf226pY:1:0:0]
+(basic_port_allocator.cc:1065): Port[c02b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1140): All candidates gathered for 0:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 0, component 1 gathering complete
+(basic_port_allocator.cc:924): Port[c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:369102903:1:udp:1686052607:103.151.173.x:46388:stun:172.17.0.2:59133:lhyB:WMuJnGJGPlb1kKyviuf226pY:1:0:0]
+(basic_port_allocator.cc:1065): Port[c02d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(basic_port_allocator.cc:1140): All candidates gathered for 1:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 1, component 1 gathering complete
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 977107859, options: nullptr, source = nullptr)
+(channel.cc:159): Destroyed channel: 1
+(webrtc_voice_engine.cc:1833): RemoveSendStream: 3594091930
+(audio_send_stream.cc:176): ~AudioSendStream: 3594091930
+(channel.cc:159): Destroyed channel: 0
+(peer_connection.cc:1077): Session: 337584701086211147 is destroyed.
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(dtmf_sender.cc:225): The Dtmf provider is deleted. Clear the sending queue.
+(webrtc_video_engine.cc:576): WebRtcVideoEngine::~WebRtcVideoEngine
+(webrtc_voice_engine.cc:214): WebRtcVoiceEngine::~WebRtcVoiceEngine
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0xd80717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:69): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(openssl_certificate.cc:109): Returning certificate
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport e0003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport e00061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: bb2q pwd: 2ejvyyTdMNUzMuYVmoE+ohD6 on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: bb2q pwd: 2ejvyyTdMNUzMuYVmoE+ohD6 on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 3218596846678272277 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[2591324077];ssrc_groups:;cname:AOdwHeGPrA4E4y4Y;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 2591324077
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 2591324077, extmap-allow-mixed: false, extensions: [], c_name: AOdwHeGPrA4E4y4Y}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 2591324077
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[1419346509,270134694];ssrc_groups:{semantics:FID;ssrcs:[1419346509,270134694]};cname:AOdwHeGPrA4E4y4Y;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 1419346509
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 1419346509, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[e002b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[e002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[e002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:41926:local::0:bb2q:2ejvyyTdMNUzMuYVmoE+ohD6:1:0:0]
+(basic_port_allocator.cc:957): Port[e002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[e002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[e002d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[e002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[e002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:4112619227:1:udp:2122260223:172.17.0.x:52695:local::0:bb2q:2ejvyyTdMNUzMuYVmoE+ohD6:1:0:0]
+(basic_port_allocator.cc:957): Port[e002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[e002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[e002ed60::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[e002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[e002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:46985:local::0:bb2q:2ejvyyTdMNUzMuYVmoE+ohD6:1:0:0]
+(basic_port_allocator.cc:957): Port[e002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[e002ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[e00303a0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[e00303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[e00303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3147983403:1:tcp:1518280447:172.17.0.x:33809:local::0:bb2q:2ejvyyTdMNUzMuYVmoE+ohD6:1:0:0]
+(basic_port_allocator.cc:957): Port[e00303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[e00303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(stun_port.cc:96): Binding request timed out from 172.17.0.x:52695 (eth0)
+(basic_port_allocator.cc:1065): Port[e002d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(basic_port_allocator.cc:1140): All candidates gathered for 1:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 1, component 1 gathering complete
+(stun_port.cc:96): Binding request timed out from 172.17.0.x:41926 (eth0)
+(basic_port_allocator.cc:1065): Port[e002b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(basic_port_allocator.cc:1140): All candidates gathered for 0:1:0
+(p2p_transport_channel.cc:933): P2PTransportChannel: 0, component 1 gathering complete
+(field_trial.cc:140): Setting field trial string:WebRTC-KeepAbsSendTimeExtension/Enabled/
+(audio_processing_impl.cc:272): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+(webrtc_voice_engine.cc:206): WebRtcVoiceEngine::WebRtcVoiceEngine
+(webrtc_video_engine.cc:572): WebRtcVideoEngine::WebRtcVideoEngine()
+(webrtc_voice_engine.cc:228): WebRtcVoiceEngine::Init
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {aec: 1, agc: 1, ns: 1, hf: 1, swap: 0, audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, typing: 1, experimental_agc: 0, experimental_ns: 0, residual_echo_detector: 1, }
+(webrtc_voice_engine.cc:431): Stereo swapping enabled? 0
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(webrtc_voice_engine.cc:525): NS set to 1
+(webrtc_voice_engine.cc:529): Typing detection is enabled? 1
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(agc_manager_direct.cc:69): [agc] GetMinMicLevel
+(agc_manager_direct.cc:73): [agc] Using default min mic level: 12
+(rtc_event_log_impl.cc:43): Creating legacy encoder for RTC event log.
+(peer_connection_factory.cc:391): Using default network controller factory
+(bitrate_prober.cc:69): Bandwidth probing enabled, set to inactive
+(paced_sender.cc:176): ProcessThreadAttached 0x1c0717e0
+(cpu_info.cc:53): Available number of cores: 16
+(aimd_rate_control.cc:113): Using aimd rate control with back off factor 0.85
+(remote_bitrate_estimator_single_stream.cc:72): RemoteBitrateEstimatorSingleStream: Instantiating.
+(remote_estimator_proxy.cc:69): Maximum interval between transport feedback RTCP messages (ms): 250
+(peer_connection.cc:1610): Adding audio transceiver in response to a call to AddTrack.
+(openssl_identity.cc:43): Making key pair
+(openssl_identity.cc:91): Returning key pair
+(openssl_certificate.cc:59): Making certificate for WebRTC
+(openssl_certificate.cc:109): Returning certificate
+(peer_connection.cc:1610): Adding video transceiver in response to a call to AddTrack.
+(used_ids.h:55): Duplicate id found. Reassigning from 102 to 127
+(used_ids.h:55): Duplicate id found. Reassigning from 104 to 125
+(used_ids.h:55): Duplicate id found. Reassigning from 106 to 124
+(used_ids.h:55): Duplicate id found. Reassigning from 103 to 123
+(used_ids.h:55): Duplicate id found. Reassigning from 105 to 122
+(used_ids.h:55): Duplicate id found. Reassigning from 1 to 14
+(used_ids.h:55): Duplicate id found. Reassigning from 3 to 13
+(used_ids.h:55): Duplicate id found. Reassigning from 5 to 12
+(used_ids.h:55): Duplicate id found. Reassigning from 6 to 11
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 0 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 0 transport 24003810
+(p2p_transport_channel.cc:526): Set backup connection ping interval to 25000 milliseconds.
+(p2p_transport_channel.cc:535): Set ICE receiving timeout to 2500 milliseconds
+(p2p_transport_channel.cc:542): Set ping most likely connection to 0
+(p2p_transport_channel.cc:549): Set stable_writable_connection_ping_interval to 2500
+(p2p_transport_channel.cc:562): Set presume writable when fully relayed to 0
+(p2p_transport_channel.cc:580): Set regather_on_failed_networks_interval to 300000
+(p2p_transport_channel.cc:587): Set receiving_switching_delay to 1000
+(jsep_transport_controller.cc:1215): Creating DtlsSrtpTransport.
+(dtls_srtp_transport.cc:62): Setting RTCP Transport on 1 transport 0
+(dtls_srtp_transport.cc:67): Setting RTP Transport on 1 transport 240061d0
+(p2p_transport_channel.cc:460): Set ICE ufrag: uvMk pwd: L8AG9cZu/La1Z+YeTFmrraa2 on transport 0
+(p2p_transport_channel.cc:460): Set ICE ufrag: uvMk pwd: L8AG9cZu/La1Z+YeTFmrraa2 on transport 1
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(channel.cc:145): Created channel for 0
+(webrtc_video_engine.cc:585): CreateMediaChannel. Options: VideoOptions {}
+(channel.cc:145): Created channel for 1
+(peer_connection.cc:4794): Session: 2098134845334441528 Old state: kStable New state: kHaveLocalOffer
+(channel.cc:824): Setting local voice description
+(webrtc_voice_engine.cc:1356): WebRtcVoiceMediaChannel::SetRecvParameters: {codecs: [AudioCodec[111:opus:48000:0:2], AudioCodec[103:ISAC:16000:0:1], AudioCodec[104:ISAC:32000:0:1], AudioCodec[9:G722:8000:0:1], AudioCodec[102:ILBC:8000:0:1], AudioCodec[0:PCMU:8000:0:1], AudioCodec[8:PCMA:8000:0:1], AudioCodec[106:CN:32000:0:1], AudioCodec[105:CN:16000:0:1], AudioCodec[13:CN:8000:0:1], AudioCodec[110:telephone-event:48000:0:1], AudioCodec[112:telephone-event:32000:0:1], AudioCodec[113:telephone-event:16000:0:1], AudioCodec[126:telephone-event:8000:0:1]], extensions: [{uri: urn:ietf:params:rtp-hdrext:ssrc-audio-level, id: 1}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_voice_engine.cc:1523): Setting receive voice codecs.
+(webrtc_voice_engine.cc:1794): AddSendStream: {id:audio_label;ssrcs:[3737838382];ssrc_groups:;cname:ETEF4Fb6OvKDBMeq;stream_ids:stream_id;}
+(delay_manager.cc:73): Delay histogram config: quantile=1041529569 forget_factor=32745 start_forget_weight=2
+(decision_logic.cc:55): NetEq decision logic settings: estimate_dtx_delay=0 time_stretch_cn=0 target_level_window_ms=100
+(neteq_impl.cc:144): NetEq config: sample_rate_hz=16000, enable_post_decode_vad=true, max_packets_in_buffer=200, min_delay_ms=0, enable_fast_accelerate=false, enable_muted_state=false, enable_rtx_handling=false
+(audio_coding_module.cc:224): Created
+(audio_send_stream.cc:160): AudioSendStream: 3737838382
+(audio_send_stream.cc:227): AudioSendStream::ConfigureStream: {rtp: {ssrc: 3737838382, extmap-allow-mixed: false, extensions: [], c_name: ETEF4Fb6OvKDBMeq}, rtcp_report_interval_ms: 5000, send_transport: (Transport), min_bitrate_bps: -1, max_bitrate_bps: -1, send_codec_spec: <unset>}
+(channel.cc:635): Add send stream ssrc: 3737838382
+(channel.cc:816): Changing voice state, recv=0 send=0
+(channel.cc:978): Setting local video description
+(webrtc_video_engine.cc:1157): SetRecvParameters: {codecs: [VideoCodec[96:VP8], VideoCodec[97:rtx], VideoCodec[98:VP9], VideoCodec[99:rtx], VideoCodec[100:VP9], VideoCodec[101:rtx], VideoCodec[127:AV1X], VideoCodec[123:rtx], VideoCodec[125:red], VideoCodec[122:rtx], VideoCodec[124:ulpfec]], extensions: [{uri: urn:ietf:params:rtp-hdrext:toffset, id: 14}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time, id: 2}, {uri: urn:3gpp:video-orientation, id: 13}, {uri: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01, id: 3}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay, id: 12}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type, id: 11}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/video-timing, id: 7}, {uri: http://tools.ietf.org/html/draft-ietf-avtext-framemarking-07, id: 8}, {uri: http://www.webrtc.org/experiments/rtp-hdrext/color-space, id: 9}, {uri: urn:ietf:params:rtp-hdrext:sdes:mid, id: 4}, {uri: urn:ietf:params:rtp-hdrext:sdes:rtp-stream-id, id: 5}, {uri: urn:ietf:params:rtp-hdrext:sdes:repaired-rtp-stream-id, id: 6}]}
+(webrtc_video_engine.cc:1172): Changing recv codecs from {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[102:AV1X]} to {VideoCodec[96:VP8], VideoCodec[98:VP9], VideoCodec[100:VP9], VideoCodec[127:AV1X]}
+(webrtc_video_engine.cc:1273): AddSendStream: {id:video_label;ssrcs:[3895586417,3243201023];ssrc_groups:{semantics:FID;ssrcs:[3895586417,3243201023]};cname:ETEF4Fb6OvKDBMeq;stream_ids:stream_id;}
+(webrtc_video_engine.cc:1320): SetLocalSsrc on all the receive streams because we added a send stream.
+(channel.cc:635): Add send stream ssrc: 3895586417
+(channel.cc:965): Changing video state, send=0
+(webrtc_voice_engine.cc:1495): Setting voice channel options: AudioOptions {}
+(webrtc_voice_engine.cc:315): WebRtcVoiceEngine::ApplyOptions: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_voice_engine.cc:436): NetEq capacity is 200
+(webrtc_voice_engine.cc:442): NetEq fast mode? 0
+(webrtc_voice_engine.cc:448): NetEq minimum delay is 0
+(webrtc_voice_engine.cc:454): NetEq handle reordered packets? 0
+(webrtc_voice_engine.cc:474): Experimental ns is enabled? 0
+(audio_processing_impl.cc:526): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: {maximum_internal_processing_rate: 48000, multi_channel_render: 0, , multi_channel_capture: 0}, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 }, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, voice_detection: { enabled: 1 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_level_minimum: 0, analog_level_maximum: 255 }, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, level_estimator: Rms, use_saturation_protector: 1, extra_saturation_margin_db: 2 } }, residual_echo_detector: { enabled: 1 }, level_estimation: { enabled: 0 } }
+(webrtc_voice_engine.cc:1513): Set voice channel options. Current options: AudioOptions {audio_jitter_buffer_max_packets: 200, audio_jitter_buffer_fast_accelerate: 0, audio_jitter_buffer_min_delay_ms: 0, audio_jitter_buffer_enable_rtx_handling: 0, }
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 3895586417, options: VideoOptions {is_screencast : false, }, source = (source))
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:375): Start getting ports with turn_port_prune_policy 0
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(conductor.cc:68): OnSuccess
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:861): Network manager has started
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:111): Filtered out ignored networks:
+(basic_port_allocator.cc:113): Net[lo:0:0:0:x:x:x:x:x/128:Loopback:id=3]
+(basic_port_allocator.cc:113): Net[lo:127.0.0.x/8:Loopback:id=2]
+(basic_port_allocator.cc:776): Allocate ports on 1 networks
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[2402b4b0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[2402b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[2402b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3494562055:1:udp:2122260223:172.17.0.x:47180:local::0:uvMk:L8AG9cZu/La1Z+YeTFmrraa2:1:0:0]
+(basic_port_allocator.cc:957): Port[2402b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[2402b4b0:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Udp
+(port.cc:186): Port[2402d190::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:1424): AllocationSequence: UDPPort will be handling the STUN candidate generation.
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[2402d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[2402d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:3494562055:1:udp:2122260223:172.17.0.x:36292:local::0:uvMk:L8AG9cZu/La1Z+YeTFmrraa2:1:0:0]
+(basic_port_allocator.cc:957): Port[2402d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(stun_port.cc:439): Port[2402d190:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Starting STUN host lookup for stun.l.google.com:19302
+(conductor.cc:333): OnIceCandidate 1
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(thread.cc:787): Waiting for the thread to join, but blocking calls have been disallowed
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Relay
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[2402ed60::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 0
+(basic_port_allocator.cc:906): Port[2402ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[2402ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:2663986679:1:tcp:1518280447:172.17.0.x:33015:local::0:uvMk:L8AG9cZu/La1Z+YeTFmrraa2:1:0:0]
+(basic_port_allocator.cc:957): Port[2402ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[2402ed60:0:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 0
+(basic_port_allocator.cc:1353): Net[eth0:172.17.0.x/16:Ethernet:id=1]: Allocation Phase=Tcp
+(port.cc:186): Port[240303a0::1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port created with network cost 0
+(basic_port_allocator.cc:885): Adding allocated port for 1
+(basic_port_allocator.cc:906): Port[240303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Added port to allocator
+(basic_port_allocator.cc:924): Port[240303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Gathered candidate: Cand[:2663986679:1:tcp:1518280447:172.17.0.x:51633:local::0:uvMk:L8AG9cZu/La1Z+YeTFmrraa2:1:0:0]
+(basic_port_allocator.cc:957): Port[240303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port ready.
+(basic_port_allocator.cc:1065): Port[240303a0:1:1:0:local:Net[eth0:172.17.0.x/16:Ethernet:id=1]]: Port completed gathering candidates.
+(conductor.cc:333): OnIceCandidate 1
+(webrtc_video_engine.cc:1232): SetVideoSend (ssrc= 3895586417, options: nullptr, source = nullptr)
+(channel.cc:159): Destroyed channel: 1
+(webrtc_voice_engine.cc:1833): RemoveSendStream: 3737838382
+(audio_send_stream.cc:176): ~AudioSendStream: 3737838382
+(channel.cc:159): Destroyed channel: 0
+(peer_connection.cc:1077): Session: 2098134845334441528 is destroyed.
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(paced_sender.cc:176): ProcessThreadAttached 0x0
+(dtmf_sender.cc:225): The Dtmf provider is deleted. Clear the sending queue.
+(webrtc_video_engine.cc:576): WebRtcVideoEngine::~WebRtcVideoEngine
+(webrtc_voice_engine.cc:214): WebRtcVoiceEngine::~WebRtcVoiceEngine

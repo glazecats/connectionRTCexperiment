@@ -1,0 +1,47 @@
+{
+    "serverless_connection":  {
+                                  "sender":  {
+                                                 "enabled":  true,
+                                                 "dest_ip":  "127.0.0.1",
+                                                 "dest_port":  8000
+                                             },
+                                  "receiver":  {
+                                                   "enabled":  false,
+                                                   "listening_ip":  "0.0.0.0",
+                                                   "listening_port":  8000
+                                               },
+                                  "autoclose":  15
+                              },
+    "bwe_feedback_duration":  100,
+    "video_source":  {
+                         "video_disabled":  {
+                                                "enabled":  false
+                                            },
+                         "webcam":  {
+                                        "enabled":  false
+                                    },
+                         "video_file":  {
+                                            "enabled":  true,
+                                            "height":  720,
+                                            "width":  1280,
+                                            "fps":  20,
+                                            "file_path":  "tmp/factor_experiments/football_dynamic_r720p_cblur_light_f20/input.yuv"
+                                        }
+                     },
+    "audio_source":  {
+                         "microphone":  {
+                                            "enabled":  false
+                                        },
+                         "audio_file":  {
+                                            "enabled":  true,
+                                            "file_path":  "inputs/audio/silent.wav"
+                                        }
+                     },
+    "save_to_file":  {
+                         "enabled":  false
+                     },
+    "logging":  {
+                    "enabled":  true,
+                    "log_output_path":  "logs/factor_experiments/football_dynamic_r720p_cblur_light_f20/sender.log"
+                }
+}
